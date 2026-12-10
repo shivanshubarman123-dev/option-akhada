@@ -1,0 +1,2115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f3d33">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="claude-wrapper" content="x">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>Option Akhada</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwZjNkMzMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNzFhMTciLz48L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0idXJsKCNiZykiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjE3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjJiODRiIiBzdHJva2Utd2lkdGg9IjIyIi8+CiAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIxNDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YyYjg0YiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtZGFzaGFycmF5PSIzIDE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+CiAgPCEtLSBjYW5kbGVzIC0tPgogIDxnIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CiAgICA8bGluZSB4MT0iMTkwIiB5MT0iMTk2IiB4Mj0iMTkwIiB5Mj0iMzQ0IiBzdHJva2U9IiNlZjUzNTAiIHN0cm9rZS13aWR0aD0iMTAiLz4KICAgIDxyZWN0IHg9IjE3MCIgeT0iMjI2IiB3aWR0aD0iNDAiIGhlaWdodD0iODYiIHJ4PSI2IiBmaWxsPSIjZWY1MzUwIi8+CiAgICA8bGluZSB4MT0iMjU2IiB5MT0iMTY4IiB4Mj0iMjU2IiB5Mj0iMzMyIiBzdHJva2U9IiMyNmMyODEiIHN0cm9rZS13aWR0aD0iMTAiLz4KICAgIDxyZWN0IHg9IjIzNiIgeT0iMjAwIiB3aWR0aD0iNDAiIGhlaWdodD0iMTAwIiByeD0iNiIgZmlsbD0iIzI2YzI4MSIvPgogICAgPGxpbmUgeDE9IjMyMiIgeTE9IjEzNiIgeDI9IjMyMiIgeTI9IjMwMCIgc3Ryb2tlPSIjMjZjMjgxIiBzdHJva2Utd2lkdGg9IjEwIi8+CiAgICA8cmVjdCB4PSIzMDIiIHk9IjE1OCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjExMiIgcng9IjYiIGZpbGw9IiMyNmMyODEiLz4KICA8L2c+Cjwvc3ZnPgo=">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: sticky ticker + wallet strip on top, one scrolling view in the middle, fixed tab bar at the bottom, order sheet slides up from the bottom edge. */
+:root{
+  --bg:#f3f6f5; --surface:#ffffff; --surface2:#e8eeec; --fg:#13201c; --muted:#5a6d67;
+  --line:#d3dcd9; --accent:#0a62c9; --accent-fg:#ffffff; --up:#0d8a5c; --down:#cc3636;
+  --itm:rgba(10,98,201,.08); --atm:rgba(214,158,20,.22); --shade:rgba(10,20,18,.45);
+  --ind1:#c27a00; --ind2:#8250c8; --ind3:#d6336c;
+  --sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d1514; --surface:#151f1d; --surface2:#1d2927; --fg:#e5eeeb; --muted:#8ea29c;
+    --line:#26342f; --accent:#5aa8ff; --accent-fg:#06111f; --up:#35d39b; --down:#f27676;
+    --itm:rgba(90,168,255,.09); --atm:rgba(238,184,60,.2); --shade:rgba(0,0,0,.6);
+    --ind1:#f0b43c; --ind2:#b794f6; --ind3:#f783ac;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d1514; --surface:#151f1d; --surface2:#1d2927; --fg:#e5eeeb; --muted:#8ea29c;
+  --line:#26342f; --accent:#5aa8ff; --accent-fg:#06111f; --up:#35d39b; --down:#f27676;
+  --itm:rgba(90,168,255,.09); --atm:rgba(238,184,60,.2); --shade:rgba(0,0,0,.6);
+  --ind1:#f0b43c; --ind2:#b794f6; --ind3:#f783ac;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{background:var(--bg)}
+body{
+  color:var(--fg); font-family:var(--sans); font-size:15px; line-height:1.4;
+  padding-block:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.app{max-width:600px;margin:0 auto;padding-bottom:96px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .down{color:var(--down)} .muted{color:var(--muted)}
+
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.tick{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.name{font-weight:600;letter-spacing:.06em;font-size:13px;text-transform:uppercase}
+.name .sim{margin-left:8px;font-size:10px;padding:2px 6px;border:1px solid var(--line);border-radius:4px;color:var(--muted);letter-spacing:.08em}
+.spotline{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+#spot{font-family:var(--mono);font-size:26px;font-weight:600;font-variant-numeric:tabular-nums}
+#chg{font-family:var(--mono);font-size:13px}
+.wallet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.wallet div{min-width:0}
+.wallet small{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.wallet b{display:block;font-family:var(--mono);font-weight:500;font-size:14px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 10px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:13px}
+.chip small{color:var(--muted);margin-left:4px}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+.chip.on small{color:inherit;opacity:.8}
+.nextday{padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:13px}
+
+.head,.row{display:grid;grid-template-columns:minmax(0,1fr) 84px minmax(0,1fr);gap:6px;align-items:center}
+.head{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);text-align:center;padding:0 0 6px}
+.row{padding:3px 0;border-radius:8px}
+.row.atm{background:var(--atm)}
+.px{height:42px;border-radius:8px;background:var(--surface);border:1px solid var(--line);font-family:var(--mono);font-size:14px;font-variant-numeric:tabular-nums}
+.px.itm{background:var(--itm)}
+.px:active{transform:scale(.98)}
+.strike{text-align:center;font-weight:600;font-size:14px;position:relative}
+.dot{position:absolute;right:2px;top:50%;width:7px;height:7px;margin-top:-3px;border-radius:50%;background:var(--accent)}
+.note{font-size:12px;color:var(--muted);margin-top:16px}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+.ph{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ph b{font-weight:600}
+.ph .pl{font-family:var(--mono);font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+.pm{display:flex;flex-wrap:wrap;gap:6px 18px;margin:8px 0 10px;font-size:13px;color:var(--muted)}
+.pm b{color:var(--fg);font-family:var(--mono);font-weight:500}
+.pa{display:flex;gap:8px}
+.slrow{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap;margin:0 0 10px}
+.slrow label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);flex:1 1 110px;min-width:0}
+.slrow input{width:100%;min-width:0;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font-family:var(--mono);font-size:16px}
+.slrow input.sl{border-color:var(--down)} .slrow input.tp{border-color:var(--up)}
+#sheet,#stSheet,#jSheet,#seSheet{max-height:calc(100% - 24px);overflow-y:auto}
+.btn{padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:14px}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--accent-fg);font-weight:600}
+.empty{padding:28px 8px;text-align:center;color:var(--muted)}
+.sum{display:flex;justify-content:space-between;margin:14px 0 10px;font-size:13px;color:var(--muted)}
+.sum b{font-family:var(--mono);font-size:15px}
+.ord{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.ord .s{font-size:11px;font-weight:600;padding:2px 6px;border-radius:4px;margin-right:6px}
+.ord .s.BUY{background:var(--up);color:var(--bg)} .ord .s.SELL{background:var(--down);color:var(--bg)}
+.ord small{display:block;color:var(--muted);font-size:12px}
+.reset{margin-top:20px;width:100%}
+
+.chartbox{position:relative;height:160px;margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.chartbox.small{height:96px;margin:10px 0 0}
+.chartbox .cv,.chartbox svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.chartbox span{position:absolute;font-size:11px;color:var(--muted);line-height:1}
+.chartbox .ttl{left:10px;top:8px;text-transform:uppercase;letter-spacing:.06em}
+.chartbox .hi{right:10px;top:8px}
+.chartbox .lo{right:10px;bottom:8px}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--surface);border-top:1px solid var(--line);
+  padding:6px max(16px,env(safe-area-inset-left,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-right,0px))}
+.tabs div{max-width:600px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.tab{padding:10px 2px;border-radius:8px;font-size:13px;color:var(--muted)}
+.chip.sm{padding:6px 10px;font-size:13px}
+.setp{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 10px;padding:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.setp label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
+.setp input{width:84px;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font-family:var(--mono);font-size:16px}
+.setp p{width:100%;margin:0;font-size:12px;color:var(--muted)}
+.cread{font-size:12px;color:var(--muted);min-height:34px;margin:2px 0 6px;line-height:1.5}
+.cread b{color:var(--fg);font-weight:500}
+.cread b.up{color:var(--up)} .cread b.down{color:var(--down)}
+.cwrap{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
+.cwrap canvas{display:block;width:100%;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.tab.on{background:var(--surface2);color:var(--fg);font-weight:600}
+.fsbar{display:none}
+#vChart.fs{position:fixed;inset:0;z-index:12;background:var(--bg);display:flex;flex-direction:column;overflow:hidden;
+  padding:calc(env(safe-area-inset-top,0px) + 6px) max(10px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 6px) max(10px,env(safe-area-inset-left,0px))}
+#vChart.fs[hidden]{display:none}
+#vChart.fs .fsbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;flex:0 0 auto}
+#vChart.fs .chips{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;flex:0 0 auto;padding-bottom:3px;margin:0 0 5px!important}
+#vChart.fs .chip{flex:0 0 auto;white-space:nowrap}
+#vChart.fs .bar{margin:0 0 5px!important;flex:0 0 auto;display:flex;gap:8px;overflow-x:auto}
+#vChart.fs .bar .chips{overflow:visible;margin:0!important}
+#vChart.fs .cwrap{flex:1 1 0;min-height:0;overflow-y:auto}
+#vChart.fs .cread{min-height:0;margin:0 0 4px;white-space:nowrap;overflow-x:auto;flex:0 0 auto}
+#vChart.fs #cHint,#vChart.fs #indInfo{display:none!important}
+#vChart.fs .setp{flex:0 0 auto;max-height:34vh;overflow:auto;margin-bottom:5px}
+#vChart.fs .setp .chips{flex-wrap:wrap;overflow:visible}
+#vChart.fs.hx .fsx{display:none}
+.rpr{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap;width:100%}
+.chip.buy{color:var(--up);font-weight:600} .chip.sell{color:var(--down);font-weight:600}
+#bt{position:fixed;inset:0;z-index:13;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;
+  padding:calc(env(safe-area-inset-top,0px) + 10px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 24px) max(16px,env(safe-area-inset-left,0px))}
+#bt .in{max-width:640px;margin:0 auto}
+#bt .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+#bt .hd b{font-size:17px}
+#bt select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit;font-size:15px;max-width:100%}
+#bt canvas{display:block;width:100%;height:150px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+
+#backdrop{position:fixed;inset:0;background:var(--shade);z-index:20}
+#sheet,#stSheet,#jSheet,#seSheet{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:600px;z-index:21;background:var(--surface);
+  border-radius:16px 16px 0 0;border:1px solid var(--line);border-bottom:0;
+  padding:16px max(16px,env(safe-area-inset-left,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-right,0px));
+  animation:up .18s ease-out}
+@keyframes up{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){#sheet,#stSheet,#jSheet,#seSheet{animation:none}}
+.sh1{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.sh1 b{font-weight:600}
+#shType button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+select.sel{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit;font-size:16px}
+.legs{margin:10px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.leg{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 10px;border-bottom:1px solid var(--line);font-size:14px}
+.leg:last-child{border-bottom:0}
+.leg .s{font-size:11px;font-weight:600;padding:2px 6px;border-radius:4px;text-align:center}
+.leg .s.BUY{background:var(--up);color:var(--bg)} .leg .s.SELL{background:var(--down);color:var(--bg)}
+.stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px;min-width:0}
+.stat small{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.stat b{font-family:var(--mono);font-weight:600;font-size:17px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:left;padding:6px 4px;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px 4px;border-bottom:1px solid var(--line);font-family:var(--mono);font-variant-numeric:tabular-nums}
+.tbl th:not(:first-child),.tbl td:not(:first-child){text-align:right;white-space:nowrap}
+.tblwrap{overflow-x:auto;margin:6px 0 14px}
+.gear{margin-left:8px;padding:5px 10px;font-size:12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
+.ta{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit;font-size:16px;resize:vertical}
+.tg{display:inline-block;font-size:11px;padding:2px 8px;border:1px solid var(--line);border-radius:999px;margin:8px 6px 0 0;color:var(--muted)}
+.jnote{margin:8px 0 0;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.pbtn{width:100%;padding:13px;border-radius:10px;font-weight:600;font-size:16px;background:var(--accent);color:var(--accent-fg);margin-top:4px}
+#guide{position:fixed;inset:0;z-index:40;background:var(--shade);display:flex;align-items:center;justify-content:center;
+  padding:16px max(16px,env(safe-area-inset-left,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-right,0px))}
+.gbox{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;max-width:420px;width:100%}
+.gbox h2{margin:6px 0 10px;font-size:20px;line-height:1.25;text-wrap:balance}
+.gbox ul{margin:0 0 16px;padding-left:18px;display:grid;gap:8px;font-size:15px}
+.gdots{display:flex;gap:6px}
+.gdots i{width:22px;height:4px;border-radius:2px;background:var(--line)}
+.gdots i.on{background:var(--accent)}
+.gact{display:flex;gap:8px}
+.gact .btn{flex:0 0 auto}
+.gact .main{flex:1}
+.h3{margin:16px 0 6px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+#shPrice{font-family:var(--mono);font-size:22px;font-weight:600}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0}
+.seg button{padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-weight:600}
+.seg button.on[data-side="BUY"]{background:var(--up);border-color:var(--up);color:var(--bg)}
+.seg button.on[data-side="SELL"]{background:var(--down);border-color:var(--down);color:var(--bg)}
+.lots{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.step{display:flex;align-items:center;gap:6px}
+.step button{width:42px;height:42px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:20px}
+.step span{min-width:44px;text-align:center;font-family:var(--mono);font-size:18px;font-weight:600}
+.info{margin:12px 0;font-size:13px;color:var(--muted);display:grid;gap:3px}
+.info b{color:var(--fg);font-family:var(--mono);font-weight:500}
+.err{color:var(--down);font-size:13px;min-height:18px;margin-bottom:6px}
+#shGo{width:100%;padding:13px;border-radius:10px;font-weight:600;font-size:16px;color:var(--bg)}
+#shGo.BUY{background:var(--up)} #shGo.SELL{background:var(--down)}
+.close{margin-top:8px;width:100%;padding:10px;color:var(--muted)}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--fg);color:var(--bg);padding:9px 14px;border-radius:10px;font-size:13px;max-width:calc(100% - 32px)}
+</style>
+
+<div class="app">
+  <header class="top">
+    <div class="tick">
+      <div class="name"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwZjNkMzMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNzFhMTciLz48L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0idXJsKCNiZykiLz4KICA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjE3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjJiODRiIiBzdHJva2Utd2lkdGg9IjIyIi8+CiAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIxNDYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YyYjg0YiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtZGFzaGFycmF5PSIzIDE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+CiAgPCEtLSBjYW5kbGVzIC0tPgogIDxnIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CiAgICA8bGluZSB4MT0iMTkwIiB5MT0iMTk2IiB4Mj0iMTkwIiB5Mj0iMzQ0IiBzdHJva2U9IiNlZjUzNTAiIHN0cm9rZS13aWR0aD0iMTAiLz4KICAgIDxyZWN0IHg9IjE3MCIgeT0iMjI2IiB3aWR0aD0iNDAiIGhlaWdodD0iODYiIHJ4PSI2IiBmaWxsPSIjZWY1MzUwIi8+CiAgICA8bGluZSB4MT0iMjU2IiB5MT0iMTY4IiB4Mj0iMjU2IiB5Mj0iMzMyIiBzdHJva2U9IiMyNmMyODEiIHN0cm9rZS13aWR0aD0iMTAiLz4KICAgIDxyZWN0IHg9IjIzNiIgeT0iMjAwIiB3aWR0aD0iNDAiIGhlaWdodD0iMTAwIiByeD0iNiIgZmlsbD0iIzI2YzI4MSIvPgogICAgPGxpbmUgeDE9IjMyMiIgeTE9IjEzNiIgeDI9IjMyMiIgeTI9IjMwMCIgc3Ryb2tlPSIjMjZjMjgxIiBzdHJva2Utd2lkdGg9IjEwIi8+CiAgICA8cmVjdCB4PSIzMDIiIHk9IjE1OCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjExMiIgcng9IjYiIGZpbGw9IiMyNmMyODEiLz4KICA8L2c+Cjwvc3ZnPgo=" alt="" width="22" height="22" style="border-radius:6px;margin-right:7px;vertical-align:-5px">Option Akhada<span class="sim">SIMULATED</span><button type="button" class="gear" id="seBtn">Settings</button></div>
+      <div class="spotline"><span id="spot">0.00</span><span id="chg">0.00</span></div>
+    </div>
+    <div class="wallet">
+      <div><small>Available</small><b id="avail">-</b></div>
+      <div><small>Margin</small><b id="margin">-</b></div>
+      <div><small>Total P&amp;L</small><b id="tpl">-</b></div>
+    </div>
+  </header>
+
+  <section id="vChain">
+    <div class="chartbox" id="spotBox"><div class="cv"></div><span class="ttl">Nifty spot · live</span><span class="hi mono"></span><span class="lo mono"></span></div>
+    <div class="bar">
+      <div class="chips" id="chips"></div>
+      <button class="nextday" id="nextDay" type="button">Agla din ▸ <span id="dayinfo"></span></button>
+    </div>
+    <div class="chips" style="margin:0 0 10px"><button class="chip" id="stBtn" type="button">Strategy builder: Straddle, Spread, Condor</button></div>
+    <div class="head"><div>Call (CE)</div><div>Strike</div><div>Put (PE)</div></div>
+    <div id="chain"></div>
+    <p class="note">Kisi bhi price par tap karo, order sheet khulegi. Neela dot = us strike par aapki position hai. "Agla din" dabane se time guzarta hai, to option ka premium (theta) girta hai aur expiry par position settle hoti hai.</p>
+  </section>
+
+  <section id="vChart" hidden>
+    <div class="fsbar"><b id="fsT">Chart</b><span class="chips" style="flex-wrap:nowrap;margin:0!important"><button class="chip sm" id="fsCtl" type="button">Controls</button><button class="chip sm" id="fsClose" type="button">✕ Band</button></span></div>
+    <div class="chips fsx" id="srcChips" style="margin-top:14px"></div>
+    <div class="bar" style="margin-top:10px">
+      <div class="chips" id="tfChips"></div>
+      <div class="chips"><button class="chip sm" id="zOut" type="button" aria-label="Zoom out">−</button><button class="chip sm" id="zIn" type="button" aria-label="Zoom in">+</button><button class="chip sm" id="liveBtn" type="button" hidden>Live ▸▸</button><button class="chip sm" id="yAuto" type="button" hidden>Auto ↕</button></div>
+    </div>
+    <div class="chips fsx" id="indChips" style="margin-bottom:10px"></div>
+    <div class="chips fsx" id="modeChips" style="margin-bottom:10px"></div>
+    <div class="setp" id="setPanel" hidden>
+      <label>EMA 1 (fast)<input id="pE1" type="number" inputmode="numeric" min="2" max="200"></label>
+      <label>EMA 2 (slow)<input id="pE2" type="number" inputmode="numeric" min="2" max="200"></label>
+      <label>SMA<input id="pS" type="number" inputmode="numeric" min="2" max="200"></label>
+      <label>Supertrend period<input id="pST" type="number" inputmode="numeric" min="2" max="100"></label>
+      <label>Supertrend multiplier<input id="pSM" type="number" inputmode="decimal" min="0.5" max="10" step="0.5"></label>
+      <div class="chips" id="presets" style="width:100%">
+        <button class="chip sm" type="button" data-p="9,15">9 / 15</button>
+        <button class="chip sm" type="button" data-p="5,13">5 / 13</button>
+        <button class="chip sm" type="button" data-p="9,21">9 / 21</button>
+        <button class="chip sm" type="button" data-p="20,50">20 / 50</button>
+      </div>
+      <div class="chips" id="pvChips" style="width:100%"><button class="chip sm" type="button" data-pv="classic">Pivot Classic</button><button class="chip sm" type="button" data-pv="fib">Pivot Fibonacci</button><button class="chip sm" type="button" data-pv="cam">Pivot Camarilla</button></div>
+      <p>Preset dabane se EMA aur Crossover dono on ho jaate hain. EMA 1, EMA 2 ke upar nikle to ▲ (buy crossover), neeche jaye to ▼ (sell crossover). Ye sirf seekhne ke liye hai, trading advice nahi.</p>
+    </div>
+    <div class="setp" id="rpPanel" hidden>
+      <div class="chips" style="width:100%">
+        <button class="chip sm" type="button" data-r="new">⏮ Naya start</button>
+        <button class="chip sm" type="button" data-r="play" id="rpPlay">▶ Play</button>
+        <button class="chip sm" type="button" data-r="step">Step ▸|</button>
+        <button class="chip sm" type="button" data-spd="1">1x</button><button class="chip sm" type="button" data-spd="3">3x</button><button class="chip sm" type="button" data-spd="10">10x</button>
+      </div>
+      <div class="rpr">
+        <button class="chip buy" type="button" data-r="buy">BUY</button>
+        <button class="chip sell" type="button" data-r="sell">SELL</button>
+        <button class="chip" type="button" data-r="close">Close</button>
+        <label>SL (points)<input id="rpSL" type="number" inputmode="decimal" min="0" placeholder="0 = off"></label>
+        <label>TP (points)<input id="rpTP" type="number" inputmode="decimal" min="0" placeholder="0 = off"></label>
+      </div>
+      <div class="cread mono" id="rpRead" style="width:100%;margin:0"></div>
+      <p>Replay: purana market candle-by-candle chalta hai, aage ka nahi dikhta. BUY/SELL dabao, SL/TP lagao aur practice karo. Ye simulated data hai, paisa virtual hai.</p>
+    </div>
+    <div class="cread mono" id="cRead"></div>
+    <div class="cwrap"><canvas id="cvs"></canvas></div>
+    <div class="chips" id="toolChips" style="margin-top:10px"></div>
+    <p class="note" id="cHint"></p>
+    <div class="note" id="indInfo" style="display:grid;gap:6px;margin-top:8px"></div>
+    <div id="bt" hidden><div class="in">
+      <div class="hd"><b>Strategy Backtest</b><button class="chip sm" id="btClose" type="button">✕ Band</button></div>
+      <p class="note" style="margin-top:0">Rule set karo, app purane simulated candles par chala ke dikhayega ki strategy ne kitna kamaya/gawaya. Entry signal ke <b>agle candle ke open</b> par hoti hai (future nahi dekhta). Agar ek candle me SL aur TP dono touch ho to SL pehle maana jata hai.</p>
+      <div class="setp">
+        <label>Strategy<select id="btSt"></select></label>
+        <label>Timeframe<select id="btF"><option value="12">1 min</option><option value="60">5 min</option><option value="180">15 min</option><option value="720">1 hour</option></select></label>
+        <label>Side<select id="btSide"><option value="both">Long + Short</option><option value="long">Sirf Long</option><option value="short">Sirf Short</option></select></label>
+        <label>Stop-loss %<input id="btSL" type="number" inputmode="decimal" min="0" step="0.05"></label>
+        <label>Target %<input id="btTP" type="number" inputmode="decimal" min="0" step="0.05"></label>
+        <label>Lots<input id="btQ" type="number" inputmode="numeric" min="1" max="100"></label>
+        <p>SL/TP 0 rakho to band. % entry price ka hota hai. EMA/Supertrend ke numbers Chart ki Settings se aate hain.</p>
+      </div>
+      <button class="btn main" id="btRun" type="button" style="width:100%;margin-bottom:12px">Backtest chalao</button>
+      <div id="btRes"></div>
+    </div></div>
+  </section>
+
+  <section id="vPos" hidden>
+    <div class="sum"><span>Open P&amp;L</span><b id="openpl" class="mono">-</b></div>
+    <div id="plist"></div>
+  </section>
+
+  <section id="vOrd" hidden>
+    <div class="chips" id="oTabs" style="margin:14px 0 10px">
+      <button type="button" class="chip on" data-o="orders">Orders</button>
+      <button type="button" class="chip" data-o="perf">Performance</button>
+      <button type="button" class="chip" data-o="journal" id="oJ">Journal</button>
+    </div>
+    <div id="oPane">
+      <div id="pendBox"></div>
+      <div id="olist"></div>
+    </div>
+    <div id="perfPane" hidden>
+      <div class="stat-grid" id="pStats"></div>
+      <div id="pExtra">
+        <div class="chartbox" id="eqBox"><div class="cv"></div><span class="ttl">Realized P&amp;L, trade by trade</span><span class="hi mono"></span><span class="lo mono"></span></div>
+        <div class="h3">Kis tarah ki trades</div>
+        <div class="tblwrap"><table class="tbl" id="pBreak"></table></div>
+        <div id="pTagsBox" hidden><div class="h3">Journal tags ke hisaab se</div><div class="tblwrap"><table class="tbl" id="pTags"></table></div></div>
+        <div class="h3">Pichli band trades</div>
+        <div class="tblwrap"><table class="tbl" id="pTrades"></table></div>
+      </div>
+    </div>
+    <div id="jPane" hidden>
+      <p class="note" style="margin:0 0 10px">Har band trade par apna note aur tag likho. Galtiyan wahi se pakdi jaati hain.</p>
+      <div id="jList"></div>
+    </div>
+    <button class="btn reset" id="reset" type="button">Account reset (naya account shuru karo)</button>
+    <p class="note">Ye paper trading hai. Saare prices simulated hain aur paise nakli. Ye koi investment advice ya tip nahi hai.</p>
+  </section>
+</div>
+
+<nav class="tabs"><div>
+  <button class="tab on" data-v="chain" type="button">Chain</button>
+  <button class="tab" data-v="chart" type="button">Chart</button>
+  <button class="tab" data-v="pos" type="button" id="tabPos">Positions</button>
+  <button class="tab" data-v="ord" type="button" id="tabOrd">Orders</button>
+</div></nav>
+
+<div id="backdrop" hidden></div>
+<div id="sheet" hidden role="dialog" aria-label="Order">
+  <div class="sh1"><b id="shTitle"></b><span id="shPrice">0.00</span></div>
+  <div class="chartbox small" id="shBox"><div class="cv"></div><span class="ttl">Premium chart</span><span class="hi mono"></span><span class="lo mono"></span></div>
+  <div class="seg" id="shSeg">
+    <button type="button" data-side="BUY" class="on">Buy</button>
+    <button type="button" data-side="SELL">Sell</button>
+  </div>
+  <div class="seg" id="shType">
+    <button type="button" data-ot="MKT" class="on">Market</button>
+    <button type="button" data-ot="LMT">Limit</button>
+  </div>
+  <div class="slrow" id="shLimRow" hidden>
+    <label for="shLim">Limit price (premium)<input id="shLim" type="number" inputmode="decimal" step="0.05" min="0" placeholder="jaise 95"></label>
+  </div>
+  <div class="lots">
+    <div><b>Lots</b><div class="muted" style="font-size:12px">1 lot = <span id="lotsz"></span> qty</div></div>
+    <div class="step"><button type="button" id="lotMinus" aria-label="Kam karo">−</button><span id="lots">1</span><button type="button" id="lotPlus" aria-label="Badhao">+</button></div>
+  </div>
+  <div class="info" id="shInfo"></div>
+  <div class="slrow">
+    <label for="shSL">Stop-loss (premium, optional)<input class="sl" id="shSL" type="number" inputmode="decimal" step="0.05" min="0" placeholder="jaise 80"></label>
+    <label for="shTP">Target (premium, optional)<input class="tp" id="shTP" type="number" inputmode="decimal" step="0.05" min="0" placeholder="jaise 160"></label>
+  </div>
+  <div class="err" id="shErr"></div>
+  <button id="shGo" type="button" class="BUY">Buy karo</button>
+  <button class="close" id="shChart" type="button" style="color:var(--accent)">Is option ka chart dekho</button>
+  <button class="close" id="shClose" type="button">Band karo</button>
+</div>
+<div id="stSheet" hidden role="dialog" aria-label="Strategy builder">
+  <div class="sh1"><b>Strategy builder</b><span class="muted" style="font-size:12px" id="stExp"></span></div>
+  <div style="margin:12px 0 8px"><label for="stSel" class="muted" style="font-size:12px">Strategy chuno</label>
+    <select class="sel" id="stSel"></select></div>
+  <p class="muted" style="font-size:13px;margin:0 0 8px" id="stDesc"></p>
+  <div class="lots" id="stWRow"><div><b>Strike gap</b><div class="muted" style="font-size:12px">ATM se doori (points)</div></div>
+    <div class="step"><button type="button" id="wMinus" aria-label="Kam karo">−</button><span id="stW">100</span><button type="button" id="wPlus" aria-label="Badhao">+</button></div></div>
+  <div class="lots" style="margin-top:8px"><div><b>Lots</b><div class="muted" style="font-size:12px">har leg par</div></div>
+    <div class="step"><button type="button" id="stLm" aria-label="Kam karo">−</button><span id="stLots">1</span><button type="button" id="stLp" aria-label="Badhao">+</button></div></div>
+  <div class="legs" id="stLegs"></div>
+  <div class="info" id="stInfo"></div>
+  <div class="err" id="stErr"></div>
+  <button id="stGo" type="button" style="width:100%;padding:13px;border-radius:10px;font-weight:600;font-size:16px;background:var(--accent);color:var(--accent-fg)">Strategy lagao</button>
+  <button class="close" id="stClose" type="button">Band karo</button>
+</div>
+<div id="jSheet" hidden role="dialog" aria-label="Trade journal">
+  <div class="sh1"><b id="jTitle"></b><span id="jPnl" class="mono"></span></div>
+  <div class="muted" style="font-size:12px;margin:4px 0 4px" id="jSub"></div>
+  <div class="h3">Tag chuno</div>
+  <div class="chips" id="jTags"></div>
+  <div class="h3">Apna note</div>
+  <label for="jNote" class="muted" style="font-size:12px;display:block;margin-bottom:6px">Kyun liya? Kya hua? Agli baar kya alag karoge?</label>
+  <textarea class="ta" id="jNote" rows="4" maxlength="500"></textarea>
+  <button class="pbtn" id="jSave" type="button" style="margin-top:12px">Save karo</button>
+  <button class="close" id="jClose" type="button">Band karo</button>
+</div>
+<div id="seSheet" hidden role="dialog" aria-label="Settings">
+  <div class="sh1"><b>Settings</b></div>
+  <div class="slrow" style="margin-top:12px">
+    <label for="seCap">Starting capital (₹)<input id="seCap" type="number" inputmode="numeric" min="10000" step="10000"></label>
+    <label for="seFee">Brokerage har order (₹)<input id="seFee" type="number" inputmode="decimal" min="0" step="1"></label>
+  </div>
+  <div class="slrow">
+    <label for="seLot">Lot size<input id="seLot" type="number" inputmode="numeric" min="1" step="1"></label>
+    <label for="seMar">Short margin (% of Nifty × qty)<input id="seMar" type="number" inputmode="decimal" min="1" max="100" step="0.5"></label>
+  </div>
+  <div class="h3">Theme</div>
+  <div class="chips" id="seTheme">
+    <button type="button" class="chip sm" data-th="auto">Auto</button>
+    <button type="button" class="chip sm" data-th="light">Light</button>
+    <button type="button" class="chip sm" data-th="dark">Dark</button>
+  </div>
+  <p class="note">Starting capital naye account (reset) par lagti hai. Brokerage, lot size aur margin turant lagte hain, par purani positions ki quantity nahi badalti.</p>
+  <div class="err" id="seErr"></div>
+  <button class="pbtn" id="seSave" type="button">Save karo</button>
+  <button class="close" id="seGuide" type="button" style="color:var(--accent)">App guide dobara dekho</button>
+  <button class="close" id="seClose" type="button">Band karo</button>
+</div>
+<div id="guide" hidden role="dialog" aria-label="App guide">
+  <div class="gbox">
+    <div class="gdots" id="gDots"></div>
+    <h2 id="gTitle"></h2>
+    <ul id="gList"></ul>
+    <div class="gact">
+      <button class="btn" id="gSkip" type="button">Skip</button>
+      <button class="btn" id="gBack" type="button">Peeche</button>
+      <button class="btn main" id="gNext" type="button">Aage</button>
+    </div>
+  </div>
+</div>
+<div id="toast" hidden></div>
+
+<script>
+(function(){
+'use strict';
+/* Prototype settings. Change LOT if the exchange revises the Nifty lot size. */
+var LOT=75, STEP=50, R=0.065, FEE=20, MARGIN=0.11, START=1000000, KEY='nifty-paper-v1';
+var $=function(id){return document.getElementById(id)};
+function fmt(n,d){d=d===undefined?2:d;return n.toLocaleString('en-IN',{minimumFractionDigits:d,maximumFractionDigits:d})}
+function inr(n){return (n<0?'-':'')+'₹'+fmt(Math.abs(n))}
+function sgnCls(n){return n>0.004?'up':(n<-0.004?'down':'')}
+function sgnTxt(n){return (n>0?'+':'')+fmt(n)}
+
+function fresh(){return {cash:START,day:0,spot:25000,open:25000,base:Date.now(),positions:[],orders:[],seq:1,pending:[],pseq:1,trades:[],fees:0,hist:[],cndl:[],cbase:0,tc:0,draws:[]}}
+function load(){try{var r=localStorage.getItem(KEY);if(!r)return null;var o=JSON.parse(r);
+  if(!o||typeof o.cash!=='number'||!Array.isArray(o.positions)||!Array.isArray(o.orders))return null;return o}catch(e){return null}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+var S=load()||fresh();
+/* User settings live in the saved account so they survive a reset */
+if(!S.set||typeof S.set!=='object')S.set={fee:FEE,lot:LOT,margin:MARGIN*100,theme:'auto',cap:START,guide:false};
+if(typeof S.start!=='number')S.start=START;
+function applySettings(){
+  FEE=S.set.fee;LOT=S.set.lot;MARGIN=S.set.margin/100;
+  var r=document.documentElement;
+  if(S.set.theme==='light'||S.set.theme==='dark')r.setAttribute('data-theme',S.set.theme);else r.removeAttribute('data-theme');
+}
+applySettings();
+/* Accounts saved by an earlier version get the new fields. Closed trades are rebuilt from the order log. */
+if(!Array.isArray(S.pending))S.pending=[];
+if(typeof S.pseq!=='number')S.pseq=1;
+if(typeof S.fees!=='number'){S.fees=0;S.orders.forEach(function(o){S.fees+=(o.fee!==undefined?o.fee:(o.note==='Expiry settle'?0:FEE))})}
+if(!Array.isArray(S.trades)){
+  S.trades=[];
+  S.orders.forEach(function(o){
+    if(o.pnl===null||o.pnl===undefined)return;
+    var lg=o.side==='SELL';
+    S.trades.push({id:o.id,sym:o.sym,type:o.sym.indexOf(' CE ')>=0?'CE':'PE',long:lg,qty:o.qty,entry:lg?o.price-o.pnl/o.qty:o.price+o.pnl/o.qty,exit:o.price,pnl:o.pnl,fee:0,why:o.note||'',t:o.t});
+  });
+}
+/* 1-minute history lives under its own key: it is large and only needed for the 5m to 4h charts */
+function loadM(){try{var r=localStorage.getItem(KEY+'-m1');if(!r)return null;var o=JSON.parse(r);if(!o||!Array.isArray(o.a)||typeof o.base!=='number')return null;return o}catch(e){return null}}
+function saveM(){try{localStorage.setItem(KEY+'-m1',JSON.stringify(M))}catch(e){}}
+var M=loadM()||{a:[],base:0};
+
+/* Black-Scholes with a simple smile so far strikes cost a bit more IV */
+function N(x){var t=1/(1+0.2316419*Math.abs(x)),d=0.3989423*Math.exp(-x*x/2);
+  var p=d*t*(0.3193815+t*(-0.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p}
+function bs(type,s,k,T,iv){var sq=Math.sqrt(T),d1=(Math.log(s/k)+(R+0.5*iv*iv)*T)/(iv*sq),d2=d1-iv*sq;
+  return type==='CE'?s*N(d1)-k*Math.exp(-R*T)*N(d2):k*Math.exp(-R*T)*N(-d2)-s*N(-d1)}
+function ltp(type,k,e,s){s=s===undefined?S.spot:s;var T=Math.max(e-S.day,0.25)/365,m=(k-s)/s,iv=0.13+1.5*m*m-0.15*m;
+  var p=bs(type,s,k,T,iv);return Math.max(0.05,Math.round(p/0.05)*0.05)}
+function gauss(){var u=1-Math.random(),v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
+
+/* ---------- charts (inline SVG, colours come from theme tokens) ---------- */
+function ensureHist(){
+  if(!Array.isArray(S.hist)||S.hist.length<2){var a=[],s=S.spot;for(var i=0;i<120;i++){a.unshift(s);s=s/Math.exp(0.00015*gauss())}S.hist=a}
+}
+function chartSvg(data,ref){
+  var n=data.length;if(n<2)return '';
+  var mn=Math.min.apply(null,data),mx=Math.max.apply(null,data);
+  if(ref!==undefined){mn=Math.min(mn,ref);mx=Math.max(mx,ref)}
+  var pad=(mx-mn)*0.14||1;mn-=pad;mx+=pad;
+  var W=600,H=150;
+  function Y(v){return H-((v-mn)/(mx-mn))*H}
+  var line=data.map(function(v,i){return (i?'L':'M')+((i/(n-1))*W).toFixed(1)+' '+Y(v).toFixed(1)}).join('');
+  var area=line+'L'+W+' '+H+'L0 '+H+'Z';
+  var col=data[n-1]>=data[0]?'var(--up)':'var(--down)';
+  var g='';for(var i=1;i<4;i++){var y=H*i/4;g+='<line x1="0" x2="'+W+'" y1="'+y+'" y2="'+y+'" stroke="var(--line)" stroke-width="1" vector-effect="non-scaling-stroke"/>'}
+  var rf=ref!==undefined?'<line x1="0" x2="'+W+'" y1="'+Y(ref).toFixed(1)+'" y2="'+Y(ref).toFixed(1)+'" stroke="var(--muted)" stroke-width="1" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>':'';
+  return '<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true">'+g+rf+
+    '<path d="'+area+'" fill="'+col+'" fill-opacity=".12" stroke="none"/>'+
+    '<path d="'+line+'" fill="none" stroke="'+col+'" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>';
+}
+function renderChart(id,data,ref){
+  var box=$(id);if(!box)return;
+  box.querySelector('.cv').innerHTML=chartSvg(data,ref);
+  box.querySelector('.hi').textContent='H '+fmt(Math.max.apply(null,data));
+  box.querySelector('.lo').textContent='L '+fmt(Math.min.apply(null,data));
+}
+function updateChart(){renderChart('spotBox',S.hist,S.open)}
+
+function expiries(){var a=[],e=(Math.floor(S.day/7)+1)*7;for(var i=0;i<4;i++)a.push(e+7*i);return a}
+function expLabel(e){return new Date(S.base+e*864e5).toLocaleDateString('en-IN',{day:'2-digit',month:'short'})}
+function sym(p){return 'NIFTY '+p.K+' '+p.type+' · '+expLabel(p.e)}
+
+/* ---------- trading engine ---------- */
+function marginUsed(){var m=0;S.positions.forEach(function(p){m+=p.margin});return m}
+/* Legs of a spread or condor carry reduced margin only while the whole group is open.
+   When any leg is closed the remaining short legs go back to full margin. */
+var building=false;
+function rehedge(){
+  if(building)return;
+  var cnt={};
+  S.positions.forEach(function(p){if(p.grp)cnt[p.grp.id]=(cnt[p.grp.id]||0)+1});
+  S.positions.forEach(function(p){
+    if(p.grp&&cnt[p.grp.id]<p.grp.n){
+      if(p.q<0)p.margin=MARGIN*S.spot*Math.abs(p.q);
+      p.grp=null;
+    }
+  });
+}
+/* mOv: margin to block for the opened short quantity (used by strategy legs) */
+function execute(type,K,e,delta,price,fee,note,mOv){
+  var pos=S.positions.filter(function(p){return p.type===type&&p.K===K&&p.e===e})[0];
+  var q0=pos?pos.q:0, avg0=pos?pos.avg:0, abs=Math.abs(delta), dir=delta>0?1:-1, closing=0;
+  if(q0!==0&&(q0>0)!==(delta>0))closing=Math.min(abs,Math.abs(q0));
+  var opening=abs-closing;
+  var marginNew=dir<0?(mOv!==undefined?mOv:MARGIN*S.spot*opening):0;
+  var released=closing>0?pos.margin*closing/Math.abs(q0):0;
+  var cashAfter=S.cash-dir*price*abs-fee;
+  var availAfter=cashAfter-(marginUsed()-released+marginNew);
+  if(opening>0&&availAfter<0){
+    return {ok:false,msg:'Funds kam hain. Is order ke liye '+inr(-availAfter)+' aur chahiye.'};
+  }
+  var pnl=null;
+  if(closing>0){pnl=(price-pos.avg)*closing*(q0>0?1:-1)}
+  S.cash=cashAfter;
+  if(!pos){pos={type:type,K:K,e:e,q:0,avg:0,margin:0};S.positions.push(pos)}
+  if(closing>0){pos.margin=pos.margin*(Math.abs(q0)-closing)/Math.abs(q0);pos.q+=dir*closing}
+  if(opening>0){
+    if(pos.q===0){pos.avg=price;pos.q=dir*opening;pos.margin=marginNew}
+    else{var tot=Math.abs(pos.q)+opening;pos.avg=(pos.avg*Math.abs(pos.q)+price*opening)/tot;pos.q+=dir*opening;pos.margin+=marginNew}
+  }
+  if(pos.q===0)S.positions=S.positions.filter(function(p){return p!==pos});
+  var tm=new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',second:'2-digit'}),
+      sy='NIFTY '+K+' '+type+' · '+expLabel(e),oid=S.seq++;
+  S.fees+=fee;
+  S.orders.push({id:oid,t:tm,sym:sy,side:dir>0?'BUY':'SELL',qty:abs,price:price,pnl:pnl,fee:fee,note:note||''});
+  if(S.orders.length>150)S.orders=S.orders.slice(-150);
+  if(closing>0){
+    S.trades.push({id:oid,sym:sy,type:type,long:q0>0,qty:closing,entry:avg0,exit:price,pnl:pnl,fee:fee,why:note||'',t:tm});
+    if(S.trades.length>500)S.trades.shift();
+  }
+  rehedge();
+  return {ok:true,pnl:pnl};
+}
+
+/* ---------- state for the UI ---------- */
+var view='chain', selExp=null, sh=null, rows=[], anchor=0, posSig='', ticks=0, toastT=null, pendSig='', oSub='orders', stSt=null;
+function ensureExp(){var ex=expiries();if(!selExp||ex.indexOf(selExp)<0)selExp=ex[0]}
+
+function toast(msg){var t=$('toast');t.textContent=msg;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(function(){t.hidden=true},2600)}
+
+/* ---------- header + wallet ---------- */
+function updateHeader(){
+  $('spot').textContent=fmt(S.spot);
+  var d=S.spot-S.open,pc=(S.spot/S.open-1)*100;
+  var c=$('chg');c.textContent=sgnTxt(d)+' ('+sgnTxt(pc)+'%)';c.className=sgnCls(d);
+  $('spot').className=sgnCls(d);
+  var val=0,mg=0,unreal=0;
+  S.positions.forEach(function(p){var l=ltp(p.type,p.K,p.e);val+=p.q*l;mg+=p.margin;unreal+=(l-p.avg)*p.q});
+  var pnl=S.cash+val-S.start;
+  var nj=S.trades.filter(function(t){return !t.jn&&!(t.tags&&t.tags.length)}).length;
+  $('oJ').textContent='Journal'+(nj?' '+nj:'');
+  $('avail').textContent=inr(S.cash-mg);
+  $('margin').textContent=inr(mg);
+  var t=$('tpl');t.textContent=(pnl>0?'+':'')+inr(pnl);t.className=sgnCls(pnl);
+  var o=$('openpl');o.textContent=(unreal>0?'+':'')+inr(unreal);o.className='mono '+sgnCls(unreal);
+  $('tabPos').textContent='Positions'+(S.positions.length?' '+S.positions.length:'');
+  $('tabOrd').textContent='Orders'+(S.pending.length?' '+S.pending.length:'');
+}
+
+/* ---------- option chain ---------- */
+function renderChips(){
+  $('chips').innerHTML=expiries().map(function(e){
+    return '<button type="button" class="chip'+(e===selExp?' on':'')+'" data-e="'+e+'">'+expLabel(e)+'<small>'+(e-S.day)+'d</small></button>'}).join('');
+  $('dayinfo').textContent='(din '+S.day+')';
+}
+function buildChain(scroll){
+  anchor=Math.round(S.spot/STEP)*STEP;
+  var h='';
+  for(var i=-10;i<=10;i++){var k=anchor+i*STEP;
+    h+='<div class="row" data-k="'+k+'"><button class="px" type="button" data-t="CE" data-k="'+k+'"></button>'+
+       '<div class="strike mono">'+k+'<i class="dot" hidden></i></div>'+
+       '<button class="px" type="button" data-t="PE" data-k="'+k+'"></button></div>';
+  }
+  $('chain').innerHTML=h;
+  rows=[].slice.call($('chain').children).map(function(r){return {k:+r.dataset.k,el:r,ce:r.children[0],pe:r.children[2],dot:r.querySelector('.dot')}});
+  updateChain();
+  if(scroll){var a=rows[10];if(a&&a.el.scrollIntoView)a.el.scrollIntoView({block:'center'})}
+}
+function updateChain(){
+  if(Math.abs(S.spot-anchor)>5*STEP){buildChain(false);return}
+  var atm=Math.round(S.spot/STEP)*STEP;
+  rows.forEach(function(r){
+    r.ce.textContent=fmt(ltp('CE',r.k,selExp));r.pe.textContent=fmt(ltp('PE',r.k,selExp));
+    r.ce.classList.toggle('itm',r.k<S.spot);r.pe.classList.toggle('itm',r.k>S.spot);
+    r.el.classList.toggle('atm',r.k===atm);
+    r.dot.hidden=!S.positions.some(function(p){return p.K===r.k&&p.e===selExp});
+  });
+}
+
+/* ---------- positions ---------- */
+function pkey(p){return p.type+'-'+p.K+'-'+p.e}
+function slrowHtml(p){
+  var k=pkey(p);
+  return '<div class="slrow"><label for="sl_'+k+'">Stop-loss<input class="sl" id="sl_'+k+'" type="number" inputmode="decimal" step="0.05" min="0" placeholder="-" value="'+(p.sl||'')+'"></label>'+
+    '<label for="tp_'+k+'">Target<input class="tp" id="tp_'+k+'" type="number" inputmode="decimal" step="0.05" min="0" placeholder="-" value="'+(p.tp||'')+'"></label>'+
+    '<button type="button" class="btn" data-act="slset">Set</button></div>';
+}
+function renderPositions(force){
+  var sig=S.positions.map(function(p){return pkey(p)+':'+p.q+':'+(p.sl||'')+':'+(p.tp||'')}).join('|');
+  if(sig!==posSig||force){
+    posSig=sig;
+    $('plist').innerHTML=S.positions.length?S.positions.map(function(p){
+      return '<div class="card" data-key="'+pkey(p)+'"><div class="ph"><div><b>NIFTY '+p.K+' '+p.type+'</b><div class="muted" style="font-size:12px">Expiry '+expLabel(p.e)+(p.grp?' · Strategy hedged':'')+'</div></div><div class="pl"></div></div>'+
+        '<div class="pm"><span>Qty <b>'+(p.q>0?'+':'')+p.q+'</b></span><span>Avg <b>'+fmt(p.avg)+'</b></span><span>LTP <b class="lt"></b></span></div>'+
+        slrowHtml(p)+'<div class="pa"><button type="button" class="btn main" data-act="sq">Square off</button><button type="button" class="btn" data-act="tr">Aur order</button><button type="button" class="btn" data-act="chart">Chart</button></div></div>';
+    }).join(''):'<div class="empty">Abhi koi position nahi hai.<br>Option Chain se kisi price par tap karke pehla trade lo.</div>';
+  }
+  updatePositions();
+}
+function updatePositions(){
+  [].forEach.call($('plist').querySelectorAll('.card'),function(c){
+    var p=S.positions.filter(function(x){return pkey(x)===c.dataset.key})[0];if(!p)return;
+    var l=ltp(p.type,p.K,p.e),pl=(l-p.avg)*p.q;
+    c.querySelector('.lt').textContent=fmt(l);
+    var el=c.querySelector('.pl');el.textContent=(pl>0?'+':'')+inr(pl);el.className='pl '+sgnCls(pl);
+  });
+}
+
+/* ---------- orders ---------- */
+function renderOrders(){
+  renderPending(true);
+  if(oSub==='perf')renderPerf();
+  if(oSub==='journal')renderJournal();
+  $('olist').innerHTML=S.orders.length?S.orders.slice().reverse().map(function(o){
+    return '<div class="ord"><div><span class="s '+o.side+'">'+o.side+'</span><b>'+o.sym+'</b><small>'+o.qty+' @ '+fmt(o.price)+' · '+o.t+(o.note?' · '+o.note:'')+'</small></div>'+
+      '<div class="mono '+(o.pnl===null?'muted':sgnCls(o.pnl))+'">'+(o.pnl===null?'-':(o.pnl>0?'+':'')+inr(o.pnl))+'</div></div>';
+  }).join(''):'<div class="empty">Abhi tak koi order nahi.</div>';
+}
+
+/* ---------- order sheet ---------- */
+function openSheet(type,K,e){
+  sh={type:type,K:K,e:e,side:'BUY',lots:1,ot:'MKT'};
+  $('sheet').hidden=false;$('backdrop').hidden=false;$('shErr').textContent='';
+  $('lotsz').textContent=LOT;$('shSL').value='';$('shTP').value='';$('shLim').value='';
+  $('shTitle').textContent='NIFTY '+K+' '+type+' · '+expLabel(e);
+  updateSheet();
+}
+function closeSheet(){sh=null;$('sheet').hidden=true;$('backdrop').hidden=true}
+function updateSheet(){
+  if(!sh)return;
+  var price=ltp(sh.type,sh.K,sh.e),qty=sh.lots*LOT;
+  $('shPrice').textContent=fmt(price);
+  renderChart('shBox',S.hist.map(function(s){return ltp(sh.type,sh.K,sh.e,s)}));
+  $('lots').textContent=sh.lots;
+  [].forEach.call($('shType').children,function(b){b.classList.toggle('on',b.dataset.ot===sh.ot)});
+  $('shLimRow').hidden=sh.ot!=='LMT';
+  [].forEach.call($('shSeg').children,function(b){b.classList.toggle('on',b.dataset.side===sh.side)});
+  var pos=S.positions.filter(function(p){return p.type===sh.type&&p.K===sh.K&&p.e===sh.e})[0];
+  var h='<div>Qty <b>'+qty+'</b></div>';
+  var ep=(sh.ot==='LMT'&&num($('shLim').value))||price;
+  if(sh.side==='BUY')h+='<div>Premium lagega <b>'+inr(ep*qty)+'</b> + brokerage <b>'+inr(FEE)+'</b></div>';
+  else h+='<div>Premium milega <b>'+inr(ep*qty)+'</b></div><div>Margin blocked (lagbhag) <b>'+inr(MARGIN*S.spot*qty)+'</b> + brokerage <b>'+inr(FEE)+'</b></div>';
+  if(sh.ot==='LMT')h+='<div>Order tab fill hoga jab premium '+(sh.side==='BUY'?'is price ya usse neeche':'is price ya usse upar')+' aayega. Tab tak Orders tab me pending rahega.</div>';
+  if(pos)h+='<div>Aapke paas abhi <b>'+(pos.q>0?'+':'')+pos.q+'</b> @ <b>'+fmt(pos.avg)+'</b></div>';
+  $('shInfo').innerHTML=h;
+  var go=$('shGo');go.className=sh.side;
+  go.textContent=sh.ot==='LMT'?(sh.side==='BUY'?'Buy limit lagao':'Sell limit lagao'):(sh.side==='BUY'?'Buy karo':'Sell karo');
+}
+function submitOrder(){
+  if(!sh)return;
+  var price=ltp(sh.type,sh.K,sh.e),qty=sh.lots*LOT;
+  var sl=num($('shSL').value),tp=num($('shTP').value),dir=sh.side==='BUY'?1:-1;
+  if(sh.ot==='LMT'){
+    var lim=num($('shLim').value);
+    if(lim===null){$('shErr').textContent='Limit price daalo';return}
+    if(dir>0&&lim>=price){$('shErr').textContent='Buy limit abhi ke price '+fmt(price)+' se neeche rakho, ya Market order lo';return}
+    if(dir<0&&lim<=price){$('shErr').textContent='Sell limit abhi ke price '+fmt(price)+' se upar rakho, ya Market order lo';return}
+    var er2=sltpErr(dir,lim,sl,tp);if(er2){$('shErr').textContent=er2;return}
+    S.pending.push({id:S.pseq++,type:sh.type,K:sh.K,e:sh.e,side:sh.side,qty:qty,limit:lim,sl:sl,tp:tp});
+    closeSheet();save();toast('Limit order lag gaya @ '+fmt(lim)+'. Orders tab me dekho');refreshAll();
+    return;
+  }
+  var er=sltpErr(dir,price,sl,tp);if(er){$('shErr').textContent=er;return}
+  var r=execute(sh.type,sh.K,sh.e,dir*qty,price,FEE,'');
+  if(!r.ok){$('shErr').textContent=r.msg;return}
+  var np=S.positions.filter(function(p){return p.type===sh.type&&p.K===sh.K&&p.e===sh.e})[0];
+  if(np&&(np.q>0?1:-1)===dir){if(sl!==null)np.sl=sl;if(tp!==null)np.tp=tp}
+  var s=sh;closeSheet();save();
+  toast((s.side==='BUY'?'Buy':'Sell')+' ho gaya: '+qty+' @ '+fmt(price));
+  refreshAll();
+}
+
+/* ---------- stop-loss and target (on the option premium) ---------- */
+function num(v){var x=parseFloat(v);return isFinite(x)&&x>0?r2(x):null}
+function sltpErr(dir,price,sl,tp){
+  if(sl!==null){
+    if(dir>0&&sl>=price)return 'Stop-loss '+fmt(price)+' se neeche rakho';
+    if(dir<0&&sl<=price)return 'Stop-loss '+fmt(price)+' se upar rakho';
+  }
+  if(tp!==null){
+    if(dir>0&&tp<=price)return 'Target '+fmt(price)+' se upar rakho';
+    if(dir<0&&tp>=price)return 'Target '+fmt(price)+' se neeche rakho';
+  }
+  return '';
+}
+function setSLTP(key,slv,tpv){
+  var p=S.positions.filter(function(x){return pkey(x)===key})[0];if(!p)return;
+  var sl=num(slv),tp=num(tpv),er=sltpErr(p.q>0?1:-1,ltp(p.type,p.K,p.e),sl,tp);
+  if(er){toast(er);return}
+  p.sl=sl;p.tp=tp;save();
+  toast(sl===null&&tp===null?'Stop-loss aur target hata diye':'Set ho gaya'+(sl!==null?' · SL '+fmt(sl):'')+(tp!==null?' · Target '+fmt(tp):''));
+  renderPositions(true);
+}
+/* Runs every second and after "Agla din". A gap can fill beyond the level, at the current premium. */
+function checkTriggers(){
+  var out=[];
+  S.positions.slice().forEach(function(p){
+    if(!p.sl&&!p.tp)return;
+    var l=ltp(p.type,p.K,p.e),isLong=p.q>0,why='';
+    if(p.sl&&(isLong?l<=p.sl:l>=p.sl))why='Stop-loss hit';
+    else if(p.tp&&(isLong?l>=p.tp:l<=p.tp))why='Target hit';
+    if(!why)return;
+    var r=execute(p.type,p.K,p.e,-p.q,l,FEE,why);
+    if(r.ok)out.push('NIFTY '+p.K+' '+p.type+': '+why+' ('+(r.pnl>0?'+':'')+inr(r.pnl||0)+')');
+  });
+  return out;
+}
+
+/* ---------- pending limit orders ---------- */
+function renderPending(force){
+  var sig=S.pending.map(function(o){return o.id}).join(','),box=$('pendBox');
+  if(sig!==pendSig||force){
+    pendSig=sig;
+    box.innerHTML=S.pending.length?'<div class="h3">Pending orders</div>'+S.pending.map(function(o){
+      return '<div class="ord" data-pid="'+o.id+'"><div><span class="s '+o.side+'">'+o.side+' LIMIT</span><b>NIFTY '+o.K+' '+o.type+' · '+expLabel(o.e)+'</b>'+
+        '<small>'+o.qty+' @ '+fmt(o.limit)+' · abhi <span class="pn mono"></span>'+(o.sl?' · SL '+fmt(o.sl):'')+(o.tp?' · Target '+fmt(o.tp):'')+'</small></div>'+
+        '<button type="button" class="btn" data-cancel="'+o.id+'">Cancel</button></div>';
+    }).join('')+'<div class="h3">Pichle orders</div>':'';
+  }
+  [].forEach.call(box.querySelectorAll('.ord'),function(el){
+    var o=S.pending.filter(function(x){return x.id===+el.dataset.pid})[0];
+    if(o)el.querySelector('.pn').textContent=fmt(ltp(o.type,o.K,o.e));
+  });
+}
+/* A buy limit fills when the premium falls to the limit, a sell limit when it rises to it. Fills at the current premium. */
+function checkPending(){
+  var out=[];
+  S.pending.slice().forEach(function(o){
+    var l=ltp(o.type,o.K,o.e),buy=o.side==='BUY',dir=buy?1:-1;
+    if(!(buy?l<=o.limit:l>=o.limit))return;
+    S.pending=S.pending.filter(function(x){return x!==o});
+    var r=execute(o.type,o.K,o.e,dir*o.qty,l,FEE,'Limit order');
+    if(!r.ok){out.push('Limit order cancel: '+r.msg);return}
+    var np=S.positions.filter(function(p){return p.type===o.type&&p.K===o.K&&p.e===o.e})[0];
+    if(np&&(np.q>0?1:-1)===dir&&!sltpErr(dir,l,o.sl,o.tp)){if(o.sl)np.sl=o.sl;if(o.tp)np.tp=o.tp}
+    out.push('Limit fill: '+o.side+' NIFTY '+o.K+' '+o.type+' @ '+fmt(l));
+  });
+  return out;
+}
+
+/* ---------- strategy builder ---------- */
+var STRAT={
+  lstraddle:{n:'Long Straddle',w:false,d:'ATM Call aur ATM Put dono kharido. Bada move chahiye, upar ya neeche. Nuksan sirf premium tak.'},
+  sstraddle:{n:'Short Straddle',w:false,d:'ATM Call aur ATM Put dono becho. Market sideways rahe to faayda. Nuksan bahut bada ho sakta hai.'},
+  lstrangle:{n:'Long Strangle',w:true,d:'OTM Call aur OTM Put kharido. Straddle se sasta, par aur bada move chahiye.'},
+  sstrangle:{n:'Short Strangle',w:true,d:'OTM Call aur OTM Put becho. Sideways market me faayda, nuksan bahut bada ho sakta hai.'},
+  bullcall:{n:'Bull Call Spread',w:true,d:'ATM Call kharido, upar ka Call becho. Halka bullish view. Faayda aur nuksan dono limited.'},
+  bearput:{n:'Bear Put Spread',w:true,d:'ATM Put kharido, neeche ka Put becho. Halka bearish view. Faayda aur nuksan dono limited.'},
+  condor:{n:'Iron Condor',w:true,d:'Dono taraf ke OTM becho aur aur door ke strike kharid kar hedge karo. Sideways market me faayda, risk limited.'}
+};
+function stPlan(){
+  var a=Math.round(S.spot/STEP)*STEP,w=stSt.w,k=stSt.k,qty=stSt.lots*LOT;
+  var defs={
+    lstraddle:[['BUY','CE',a],['BUY','PE',a]],
+    sstraddle:[['SELL','CE',a],['SELL','PE',a]],
+    lstrangle:[['BUY','CE',a+w],['BUY','PE',a-w]],
+    sstrangle:[['SELL','CE',a+w],['SELL','PE',a-w]],
+    bullcall:[['BUY','CE',a],['SELL','CE',a+w]],
+    bearput:[['BUY','PE',a],['SELL','PE',a-w]],
+    condor:[['SELL','CE',a+w],['SELL','PE',a-w],['BUY','CE',a+2*w],['BUY','PE',a-2*w]]
+  }[k];
+  var legs=defs.map(function(d){return {side:d[0],type:d[1],K:d[2],qty:qty,price:ltp(d[1],d[2],selExp),m:0}});
+  var hedged=(k==='condor'||k==='bullcall'||k==='bearput'),net=0,margin=0;
+  legs.forEach(function(l){net+=(l.side==='SELL'?1:-1)*l.price*qty});
+  if(k==='condor')legs[0].m=w*qty;
+  else if(!hedged)legs.forEach(function(l){if(l.side==='SELL')l.m=MARGIN*S.spot*qty});
+  legs.forEach(function(l){margin+=l.m});
+  return {legs:legs,net:net,fees:FEE*legs.length,margin:margin,hedged:hedged,qty:qty};
+}
+function renderSt(){
+  var d=STRAT[stSt.k],p=stPlan(),k=stSt.k;
+  $('stDesc').textContent=d.d;$('stWRow').hidden=!d.w;$('stW').textContent=stSt.w;$('stLots').textContent=stSt.lots;
+  $('stExp').textContent='Expiry '+expLabel(selExp);
+  $('stLegs').innerHTML=p.legs.map(function(l){
+    return '<div class="leg"><span class="s '+l.side+'">'+l.side+'</span><span>NIFTY '+l.K+' '+l.type+'</span><span class="mono">'+fmt(l.price)+'</span></div>';
+  }).join('');
+  var h='<div>'+(p.net>=0?'Net credit':'Net debit')+' <b>'+inr(Math.abs(p.net))+'</b> + brokerage <b>'+inr(p.fees)+'</b></div>'+
+    '<div>Margin blocked (lagbhag) <b>'+inr(p.margin)+'</b>'+(p.hedged?' (hedge ka benefit mana gaya)':'')+'</div>';
+  if(k==='bullcall'||k==='bearput')h+='<div>Max profit <b>'+inr(p.qty*stSt.w+p.net)+'</b> · Max loss <b>'+inr(-p.net)+'</b></div>';
+  else if(k==='condor')h+='<div>Max profit <b>'+inr(p.net)+'</b> · Max loss <b>'+inr(p.qty*stSt.w-p.net)+'</b></div>';
+  else if(k==='lstraddle'||k==='lstrangle')h+='<div>Max loss <b>'+inr(-p.net)+'</b> · Max profit unlimited</div>';
+  else h+='<div>Max profit <b>'+inr(p.net)+'</b> · Max loss unlimited</div>';
+  $('stInfo').innerHTML=h;
+}
+function openSt(){
+  if(stSt===null)stSt={k:'lstraddle',w:100,lots:1};
+  $('stSel').innerHTML=Object.keys(STRAT).map(function(k){return '<option value="'+k+'">'+STRAT[k].n+'</option>'}).join('');
+  $('stSel').value=stSt.k;$('stErr').textContent='';
+  $('stSheet').hidden=false;$('backdrop').hidden=false;renderSt();
+}
+function closeSt(){$('stSheet').hidden=true;if($('sheet').hidden)$('backdrop').hidden=true}
+function placeStrategy(){
+  if(!stSt)return;
+  var p=stPlan(),name=STRAT[stSt.k].n;
+  var need=marginUsed()+p.margin-(S.cash+p.net-p.fees);
+  if(need>0){$('stErr').textContent='Funds kam hain. Is strategy ke liye '+inr(need)+' aur chahiye.';return}
+  var order=p.legs.filter(function(l){return l.side==='BUY'}).concat(p.legs.filter(function(l){return l.side==='SELL'}));
+  var gid=S.seq,tagged=[],filled=0,fail='';
+  building=true;
+  order.forEach(function(l){
+    if(fail)return;
+    var ex=S.positions.some(function(x){return x.type===l.type&&x.K===l.K&&x.e===selExp});
+    var r=execute(l.type,l.K,selExp,(l.side==='BUY'?1:-1)*l.qty,l.price,FEE,'Strategy: '+name,(l.side==='SELL'&&!ex)?l.m:undefined);
+    if(!r.ok){fail=r.msg;return}
+    filled++;
+    if(!ex){var np=S.positions.filter(function(x){return x.type===l.type&&x.K===l.K&&x.e===selExp})[0];if(np)tagged.push(np)}
+  });
+  if(p.hedged&&tagged.length>1)tagged.forEach(function(x){x.grp={id:gid,n:tagged.length}});
+  building=false;rehedge();
+  save();
+  if(fail){
+    $('stErr').textContent=fail+(filled?' ('+filled+' leg fill ho chuki hai, Positions me dekho)':'');
+    refreshAll();return;
+  }
+  closeSt();refreshAll();setView('pos');
+  toast(name+' lag gayi: '+filled+' legs');
+}
+
+/* ---------- performance ---------- */
+function sumOf(a,f){var s=0;a.forEach(function(x){s+=f(x)});return s}
+function renderPerf(){
+  var T=S.trades,box=$('pStats');
+  if(!T.length){
+    box.innerHTML='<div class="empty" style="grid-column:1/-1">Abhi koi band trade nahi hai. Kuch trades square off karo, phir yahan stats dikhenge.</div>';
+    $('pExtra').hidden=true;return;
+  }
+  $('pExtra').hidden=false;
+  var wins=T.filter(function(t){return t.pnl>0}),loss=T.filter(function(t){return t.pnl<0});
+  var gross=sumOf(T,function(t){return t.pnl}),sw=sumOf(wins,function(t){return t.pnl}),sl=sumOf(loss,function(t){return t.pnl});
+  var net=gross-S.fees,best=Math.max.apply(null,T.map(function(t){return t.pnl})),worst=Math.min.apply(null,T.map(function(t){return t.pnl}));
+  var cum=0,peak=0,dd=0,eq=[0];
+  T.forEach(function(t){cum+=t.pnl;eq.push(cum);if(cum>peak)peak=cum;if(peak-cum>dd)dd=peak-cum});
+  function tile(l,v,c){return '<div class="stat"><small>'+l+'</small><b class="'+(c||'')+'">'+v+'</b></div>'}
+  function money(v){return (v>0?'+':'')+inr(v)}
+  box.innerHTML=
+    tile('Band trades',T.length)+
+    tile('Win rate',fmt(wins.length/T.length*100,1)+'%')+
+    tile('Net P&amp;L (brokerage ke baad)',money(net),sgnCls(net))+
+    tile('Gross P&amp;L',money(gross),sgnCls(gross))+
+    tile('Brokerage (ab tak)',inr(S.fees))+
+    tile('Profit factor',loss.length?fmt(sw/-sl):'∞')+
+    tile('Avg win',wins.length?money(sw/wins.length):'-',wins.length?'up':'')+
+    tile('Avg loss',loss.length?money(sl/loss.length):'-',loss.length?'down':'')+
+    tile('Best trade',money(best),sgnCls(best))+
+    tile('Worst trade',money(worst),sgnCls(worst))+
+    tile('Max drawdown',inr(dd),dd>0?'down':'')+
+    tile('Jeet / Haar',wins.length+' / '+loss.length);
+  renderChart('eqBox',eq,0);
+  function row(label,a){
+    var w=a.filter(function(t){return t.pnl>0}).length,p=sumOf(a,function(t){return t.pnl});
+    return '<tr><td>'+label+'</td><td>'+a.length+'</td><td>'+(a.length?fmt(w/a.length*100,0)+'%':'-')+'</td><td class="'+sgnCls(p)+'">'+(a.length?money(p):'-')+'</td></tr>';
+  }
+  $('pBreak').innerHTML='<tr><th>Type</th><th>Trades</th><th>Win</th><th>P&amp;L</th></tr>'+
+    row('Long (buy karke)',T.filter(function(t){return t.long}))+row('Short (sell karke)',T.filter(function(t){return !t.long}))+
+    row('Call (CE)',T.filter(function(t){return t.type==='CE'}))+row('Put (PE)',T.filter(function(t){return t.type==='PE'}));
+  $('pTrades').innerHTML='<tr><th>Trade</th><th>Entry</th><th>Exit</th><th>P&amp;L</th></tr>'+
+    T.slice(-20).reverse().map(function(t){
+      return '<tr><td>'+t.sym.replace('NIFTY ','')+'<br><span class="muted" style="font-size:11px;font-family:var(--sans)">'+(t.long?'Long':'Short')+' · '+t.qty+' qty'+(t.why?' · '+t.why:'')+'</span></td>'+
+        '<td>'+fmt(t.entry)+'</td><td>'+fmt(t.exit)+'</td><td class="'+sgnCls(t.pnl)+'">'+money(t.pnl)+'</td></tr>';
+    }).join('');
+  var tg={};
+  T.forEach(function(t){(t.tags||[]).forEach(function(g){(tg[g]=tg[g]||[]).push(t)})});
+  var keys=Object.keys(tg);
+  $('pTagsBox').hidden=!keys.length;
+  $('pTags').innerHTML=keys.length?'<tr><th>Tag</th><th>Trades</th><th>Win</th><th>P&amp;L</th></tr>'+keys.map(function(g){return row(g,tg[g])}).join(''):'';
+}
+function syncOSub(){
+  [].forEach.call($('oTabs').children,function(c){c.classList.toggle('on',c.dataset.o===oSub)});
+  $('oPane').hidden=oSub!=='orders';$('perfPane').hidden=oSub!=='perf';$('jPane').hidden=oSub!=='journal';
+  if(oSub==='perf')renderPerf();else if(oSub==='journal')renderJournal();else renderPending(true);
+}
+
+/* ---------- journal ---------- */
+var JTAGS=['Plan follow kiya','Sahi entry','FOMO','Jaldi kiya','SL nahi lagaya','Overtrade','Dar ke band kiya'],jt=null;
+function moneyS(v){return (v>0?'+':'')+inr(v)}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function renderJournal(){
+  var T=S.trades.slice(-50).reverse();
+  $('jList').innerHTML=T.length?T.map(function(t){
+    var has=t.jn||(t.tags&&t.tags.length);
+    return '<div class="card"><div class="ph"><div><b>'+t.sym.replace('NIFTY ','')+'</b><div class="muted" style="font-size:12px">'+(t.long?'Long':'Short')+' · '+t.qty+' qty · '+fmt(t.entry)+' → '+fmt(t.exit)+(t.why?' · '+esc(t.why):'')+'</div></div>'+
+      '<div class="pl '+sgnCls(t.pnl)+'">'+moneyS(t.pnl)+'</div></div>'+
+      (t.tags&&t.tags.length?'<div>'+t.tags.map(function(g){return '<span class="tg">'+esc(g)+'</span>'}).join('')+'</div>':'')+
+      (t.jn?'<p class="jnote">'+esc(t.jn)+'</p>':'')+
+      '<div class="pa" style="margin-top:10px"><button type="button" class="btn'+(has?'':' main')+'" data-jedit="'+t.id+'">'+(has?'Note badlo':'Note likho')+'</button></div></div>';
+  }).join(''):'<div class="empty">Abhi koi band trade nahi hai.<br>Pehli trade square off karo, phir yahan uska note likh sakoge.</div>';
+}
+function openJ(id){
+  var t=S.trades.filter(function(x){return x.id===id})[0];if(!t)return;
+  jt={id:id,tags:(t.tags||[]).slice()};
+  $('jTitle').textContent=t.sym.replace('NIFTY ','');
+  var p=$('jPnl');p.textContent=moneyS(t.pnl);p.className='mono '+sgnCls(t.pnl);
+  $('jSub').textContent=(t.long?'Long':'Short')+' · '+t.qty+' qty · entry '+fmt(t.entry)+' → exit '+fmt(t.exit)+(t.why?' · '+t.why:'');
+  $('jNote').value=t.jn||'';
+  renderJTags();
+  $('jSheet').hidden=false;$('backdrop').hidden=false;
+}
+function renderJTags(){
+  $('jTags').innerHTML=JTAGS.map(function(g,i){return '<button type="button" class="chip sm'+(jt.tags.indexOf(g)>=0?' on':'')+'" data-g="'+i+'">'+g+'</button>'}).join('');
+}
+function closeJ(){$('jSheet').hidden=true;jt=null;if($('sheet').hidden&&$('stSheet').hidden&&$('seSheet').hidden)$('backdrop').hidden=true}
+function saveJ(){
+  if(!jt)return;
+  var t=S.trades.filter(function(x){return x.id===jt.id})[0];
+  if(t){t.tags=jt.tags.slice();t.jn=$('jNote').value.trim().slice(0,500)}
+  save();closeJ();toast('Journal save ho gaya');
+  renderJournal();updateHeader();if(oSub==='perf')renderPerf();
+}
+
+/* ---------- settings ---------- */
+function openSe(){
+  $('seCap').value=S.set.cap;$('seFee').value=S.set.fee;$('seLot').value=S.set.lot;$('seMar').value=S.set.margin;
+  $('seErr').textContent='';syncTheme();
+  $('seSheet').hidden=false;$('backdrop').hidden=false;
+}
+function closeSe(){$('seSheet').hidden=true;if($('sheet').hidden&&$('stSheet').hidden&&$('jSheet').hidden)$('backdrop').hidden=true}
+function syncTheme(){[].forEach.call($('seTheme').children,function(b){b.classList.toggle('on',b.dataset.th===S.set.theme)})}
+function saveSe(){
+  var cap=parseFloat($('seCap').value),fee=parseFloat($('seFee').value),lot=parseInt($('seLot').value,10),mar=parseFloat($('seMar').value);
+  if(!(cap>=10000&&cap<=100000000)){$('seErr').textContent='Capital ₹10,000 se ₹10 crore ke beech rakho';return}
+  if(!(fee>=0&&fee<=500)){$('seErr').textContent='Brokerage ₹0 se ₹500 ke beech rakho';return}
+  if(!(lot>=1&&lot<=1000)){$('seErr').textContent='Lot size 1 se 1000 ke beech rakho';return}
+  if(!(mar>=1&&mar<=100)){$('seErr').textContent='Margin 1% se 100% ke beech rakho';return}
+  var capChanged=cap!==S.start;
+  S.set.cap=cap;S.set.fee=fee;S.set.lot=lot;S.set.margin=mar;
+  applySettings();save();closeSe();refreshAll();req();
+  toast(capChanged?'Settings save. Nayi capital account reset ke baad lagegi':'Settings save ho gayi');
+}
+
+/* ---------- first-time guide ---------- */
+var GST=[
+  {t:'Ye paper trading hai',b:['Aapko virtual paisa milta hai, asli paisa nahi','Saare Nifty aur option prices simulated hain, asli market ke nahi','Ye sirf seekhne ke liye hai. Koi tip ya investment advice nahi']},
+  {t:'Option chain se trade lo',b:['Chain tab me kisi bhi price par tap karo','Market ya Limit order, saath me Stop-loss aur Target','Neela dot ka matlab us strike par aapki position hai']},
+  {t:'Chart aur indicators',b:['Chart tab me candlestick, 5s se 4h tak','SMA, EMA crossover, Bollinger, RSI aur MACD','Line, Fib, Box jaise drawing tools. Kisi option ka chart bhi dekh sakte ho']},
+  {t:'Strategy aur time',b:['Strategy builder se Straddle, Spread, Condor ek tap me','"Agla din" dabane se time aage badhta hai aur premium (theta) girta hai','Expiry par position apne aap settle ho jati hai']},
+  {t:'Seekhne ke tools',b:['Positions me live P&L aur Square off','Orders tab me Performance: win rate, drawdown, equity curve','Journal me har trade ka note aur tag likho. Settings se capital aur brokerage badlo']}
+];
+var gi=0;
+function renderGuide(){
+  var s=GST[gi];
+  $('gDots').innerHTML=GST.map(function(x,i){return '<i class="'+(i<=gi?'on':'')+'"></i>'}).join('');
+  $('gTitle').textContent=s.t;
+  $('gList').innerHTML=s.b.map(function(x){return '<li>'+x+'</li>'}).join('');
+  $('gBack').hidden=gi===0;
+  $('gSkip').hidden=gi===GST.length-1;
+  $('gNext').textContent=gi===GST.length-1?'Samajh gaya, shuru karo':'Aage';
+}
+function openGuide(){gi=0;renderGuide();$('guide').hidden=false}
+function closeGuide(){$('guide').hidden=true;S.set.guide=true;save()}
+function closeAllSheets(){closeSheet();closeSt();closeJ();closeSe()}
+
+/* ---------- actions ---------- */
+function squareOff(key){
+  var p=S.positions.filter(function(x){return pkey(x)===key})[0];if(!p)return;
+  var price=ltp(p.type,p.K,p.e),r=execute(p.type,p.K,p.e,-p.q,price,FEE,'Square off');
+  if(!r.ok){toast(r.msg);return}
+  save();toast('Position band: '+(r.pnl>0?'+':'')+inr(r.pnl||0));refreshAll();
+}
+function nextDay(){
+  S.day++;S.spot=Math.max(1000,S.spot*Math.exp(0.006*gauss()));S.open=S.spot;newCandle();
+  var n=0;
+  S.positions.slice().forEach(function(p){
+    if(p.e<=S.day){var pr=p.type==='CE'?Math.max(S.spot-p.K,0):Math.max(p.K-S.spot,0);execute(p.type,p.K,p.e,-p.q,pr,0,'Expiry settle');n++}
+  });
+  var gone=S.pending.length;S.pending=S.pending.filter(function(o){return o.e>S.day});gone-=S.pending.length;
+  var hits=checkPending().concat(checkTriggers());
+  if(gone)hits.push(gone+' pending order expiry se cancel hue');
+  ensureExp();save();
+  toast(hits.length?hits.join(' | '):(n?'Expiry par '+n+' position settle hui':'Ek din aage badha'));
+  refreshAll();buildChain(false);
+}
+function refreshAll(){updateChart();renderChips();renderPositions(true);renderOrders();updateHeader();if(rows.length)updateChain();updateSheet()}
+function setView(v){
+  view=v;
+  $('vChain').hidden=v!=='chain';$('vChart').hidden=v!=='chart';$('vPos').hidden=v!=='pos';$('vOrd').hidden=v!=='ord';
+  [].forEach.call(document.querySelectorAll('.tab'),function(t){t.classList.toggle('on',t.dataset.v===v)});
+  if(v==='pos')renderPositions(true);if(v==='ord')renderOrders();if(v==='chart')drawChart();
+  window.scrollTo(0,0);
+}
+
+/* ---------- events ---------- */
+$('chips').addEventListener('click',function(ev){var b=ev.target.closest('.chip');if(!b)return;selExp=+b.dataset.e;renderChips();buildChain(false)});
+$('chain').addEventListener('click',function(ev){var b=ev.target.closest('.px');if(!b)return;openSheet(b.dataset.t,+b.dataset.k,selExp)});
+$('plist').addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;var c=b.closest('.card');if(!c)return;
+  if(b.dataset.act==='sq')squareOff(c.dataset.key);
+  else if(b.dataset.act==='slset')setSLTP(c.dataset.key,c.querySelector('.sl').value,c.querySelector('.tp').value);
+  else if(b.dataset.act==='chart'){var q=S.positions.filter(function(x){return pkey(x)===c.dataset.key})[0];if(q)showOptChart(q.type,q.K,q.e)}
+  else{var p=S.positions.filter(function(x){return pkey(x)===c.dataset.key})[0];if(p)openSheet(p.type,p.K,p.e)}
+});
+document.querySelector('.tabs').addEventListener('click',function(ev){var t=ev.target.closest('.tab');if(t)setView(t.dataset.v)});
+$('nextDay').addEventListener('click',nextDay);
+$('shSeg').addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b||!sh)return;sh.side=b.dataset.side;$('shErr').textContent='';updateSheet()});
+$('lotMinus').addEventListener('click',function(){if(sh&&sh.lots>1){sh.lots--;$('shErr').textContent='';updateSheet()}});
+$('lotPlus').addEventListener('click',function(){if(sh&&sh.lots<50){sh.lots++;$('shErr').textContent='';updateSheet()}});
+$('shGo').addEventListener('click',submitOrder);
+$('shClose').addEventListener('click',closeSheet);
+$('shChart').addEventListener('click',function(){if(sh)showOptChart(sh.type,sh.K,sh.e)});
+$('backdrop').addEventListener('click',closeAllSheets);
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){closeAllSheets();if(!$('guide').hidden)closeGuide()}});
+$('shType').addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b||!sh)return;
+  sh.ot=b.dataset.ot;
+  if(sh.ot==='LMT'&&!$('shLim').value)$('shLim').value=ltp(sh.type,sh.K,sh.e).toFixed(2);
+  $('shErr').textContent='';updateSheet();
+});
+$('shLim').addEventListener('input',function(){$('shErr').textContent='';updateSheet()});
+$('pendBox').addEventListener('click',function(ev){
+  var b=ev.target.closest('[data-cancel]');if(!b)return;
+  var id=+b.dataset.cancel;
+  S.pending=S.pending.filter(function(o){return o.id!==id});
+  save();toast('Pending order cancel ho gaya');renderPending(true);updateHeader();
+});
+$('oTabs').addEventListener('click',function(ev){var b=ev.target.closest('[data-o]');if(!b)return;oSub=b.dataset.o;syncOSub()});
+$('stBtn').addEventListener('click',openSt);
+$('stSel').addEventListener('change',function(){stSt.k=this.value;$('stErr').textContent='';renderSt()});
+$('wMinus').addEventListener('click',function(){if(stSt.w>50){stSt.w-=50;renderSt()}});
+$('wPlus').addEventListener('click',function(){if(stSt.w<500){stSt.w+=50;renderSt()}});
+$('stLm').addEventListener('click',function(){if(stSt.lots>1){stSt.lots--;$('stErr').textContent='';renderSt()}});
+$('stLp').addEventListener('click',function(){if(stSt.lots<50){stSt.lots++;$('stErr').textContent='';renderSt()}});
+$('stGo').addEventListener('click',placeStrategy);
+$('stClose').addEventListener('click',closeSt);
+$('jList').addEventListener('click',function(ev){var b=ev.target.closest('[data-jedit]');if(b)openJ(+b.dataset.jedit)});
+$('jTags').addEventListener('click',function(ev){
+  var b=ev.target.closest('[data-g]');if(!b||!jt)return;
+  var g=JTAGS[+b.dataset.g],i=jt.tags.indexOf(g);
+  if(i>=0)jt.tags.splice(i,1);else jt.tags.push(g);
+  renderJTags();
+});
+$('jSave').addEventListener('click',saveJ);
+$('jClose').addEventListener('click',closeJ);
+$('seBtn').addEventListener('click',openSe);
+$('seSave').addEventListener('click',saveSe);
+$('seClose').addEventListener('click',closeSe);
+$('seTheme').addEventListener('click',function(ev){
+  var b=ev.target.closest('[data-th]');if(!b)return;
+  S.set.theme=b.dataset.th;applySettings();save();syncTheme();req();
+  updateChart();
+});
+$('seGuide').addEventListener('click',function(){closeSe();openGuide()});
+$('gNext').addEventListener('click',function(){if(gi<GST.length-1){gi++;renderGuide()}else closeGuide()});
+$('gBack').addEventListener('click',function(){if(gi>0){gi--;renderGuide()}});
+$('gSkip').addEventListener('click',closeGuide);
+if(!S.set.guide)openGuide();
+var resetT=null;
+$('reset').addEventListener('click',function(){
+  var b=$('reset');
+  if(b.dataset.arm==='1'){
+    clearTimeout(resetT);b.dataset.arm='0';b.textContent='Account reset (naya account shuru karo)';
+    var keepSet=S.set;S=fresh();S.set=keepSet;S.start=keepSet.cap;S.cash=keepSet.cap;ensureHist();ensureCandles();off=0;selG=null;preview=null;tool='pan';syncChartUi();selExp=null;ensureExp();save();closeSheet();refreshAll();buildChain(true);toast('Account reset ho gaya');
+  }else{
+    b.dataset.arm='1';b.textContent='Pakka reset? Dobara dabao';
+    resetT=setTimeout(function(){b.dataset.arm='0';b.textContent='Account reset (naya account shuru karo)'},4000);
+  }
+});
+
+/* ---------- candlestick chart tab ---------- */
+/* f = candle length in 5-second units */
+var TF=[{l:'5s',f:1},{l:'15s',f:3},{l:'30s',f:6},{l:'1m',f:12},{l:'5m',f:60},{l:'15m',f:180},{l:'1h',f:720},{l:'4h',f:2880}];
+var HINT={
+  pan:'Ungli se side me kheencho, do ungli se zoom karo. Candle par tap karo to uska O/H/L/C dikhega.',
+  line:'Line: chart par tap karke pehla point rakho (point dikhega, use kheench ke hila sakte ho), phir doosri jagah tap karo ya kheencho.',
+  hline:'H-Line: jis price par line chahiye wahan tap karo.',
+  fib:'Fib: tap karke pehla point rakho, phir doosra point tap karo ya kheencho. Pehle point ko kheench ke hila bhi sakte ho.',
+  box:'Rect: tap karke pehla corner rakho, phir doosra corner tap karo ya kheencho.',
+  prange:'Price range: tap karke pehla point rakho, phir doosra tap karo ya kheencho. Difference aur % dikhega.',
+  drange:'Date range: tap karke pehla point rakho, phir doosra tap karo ya kheencho. Bars aur time dikhega.',
+  long:'Long position: entry par tap karo ya upar kheencho (target). SL aur target ke handle baad me kheench ke badal sakte ho. R:R upar dikhta hai.',
+  short:'Short position: entry par tap karo ya neeche kheencho (target). SL aur target ke handle baad me kheench ke badal sakte ho.'
+};
+var yz=1,yo=0,cv=$('cvs'),cx=cv.getContext('2d'),cw=9,off=0,tool='pan',selG=null,preview=null,L=null,raf=0,ptrs={},gest=null;
+var RPL={on:false,abs:0,play:false,spd:1,tmr:0,pos:null,tr:[],sl:0,tp:0},BT={show:false,marks:null,res:null};
+var setOpen=false,selD=null,fs=false,DT=['line','hline','fib','box','prange','drange','long','short'];
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+function req(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;drawChart()})}
+function r2(v){return Math.round(v*100)/100}
+
+function ensureCandles(){
+  if(!Array.isArray(S.draws))S.draws=[];
+  if(typeof S.cbase!=='number')S.cbase=0;
+  if(typeof S.tc!=='number')S.tc=0;
+  if(!S.ui||typeof S.ui.f!=='number'||!S.ui.ind)S.ui={f:1,ind:{sma:true,ema:false,cross:false,bb:false,rsi:false,macd:false}};
+  if(!S.ui.p)S.ui.p={ema1:9,ema2:15,sma:20};
+  if(S.ui.src===undefined)S.ui.src=null;
+  if(S.ui.p.stp===undefined){S.ui.p.stp=10;S.ui.p.stm=3}
+  if(!S.ui.p.pv)S.ui.p.pv='classic';
+  if(!S.ui.bt)S.ui.bt={st:'ema',F:60,side:'both',sl:0.3,tp:0.6,qty:1};
+  if(S.ui.ind.cross===undefined)S.ui.ind.cross=false;
+  if(S.cver===2&&Array.isArray(S.cndl)&&S.cndl.length>=30&&typeof S.t0==='number'&&M.a.length>=30)return;
+  /* One continuous simulated path: 14,400 minutes of history, then 600 five-second candles. */
+  var M0=14400,R=600,tot=M0*12+R,p=1,i,k,a=[],tail=[],mc=null,cnt=0;
+  for(i=0;i<tot;i++){
+    var o=p,h=p,l=p,c=p;
+    for(k=0;k<5;k++){c*=Math.exp(0.00015*gauss());if(c>h)h=c;if(c<l)l=c}
+    p=c;
+    if(i>=M0*12)tail.push([o,h,l,c]);
+    if(cnt===0)mc=[o,h,l,c];else{if(h>mc[1])mc[1]=h;if(l<mc[2])mc[2]=l;mc[3]=c}
+    if(++cnt===12){a.push(mc);cnt=0}
+  }
+  var sc=S.spot/p;
+  function rc(r){return [r2(r[0]*sc),r2(r[1]*sc),r2(r[2]*sc),r2(r[3]*sc)]}
+  var s0=r2(S.spot);
+  S.cndl=tail.map(rc);S.cndl.push([s0,s0,s0,s0]);
+  M.a=a.map(rc);M.a.push([s0,s0,s0,s0]);M.base=0;
+  S.cbase=M0*12;S.tc=0;S.t0=Date.now()-5000*(M0*12+R);
+  S.draws=[];S.cver=2;
+  saveM();save();
+}
+function newCandle(){
+  var s=r2(S.spot);S.tc=0;S.cndl.push([s,s,s,s]);
+  var J=S.cbase+S.cndl.length-1,mid=Math.floor(J/12),lastId=M.base+M.a.length-1;
+  if(mid>lastId){M.a.push([s,s,s,s]);if(M.a.length>20000){M.a.shift();M.base++}}
+  if(S.cndl.length>1500){S.cndl.shift();S.cbase++}
+}
+function candleTick(){
+  var c=S.cndl[S.cndl.length-1],m=M.a[M.a.length-1],s=r2(S.spot);
+  c[3]=s;if(s>c[1])c[1]=s;if(s<c[2])c[2]=s;
+  m[3]=s;if(s>m[1])m[1]=s;if(s<m[2])m[2]=s;
+  if(++S.tc>=5)newCandle();
+}
+/* F = candle length in 5s units. Up to 30s it is built from the 5s candles, from 1m up from the 1m candles. */
+function aggArr(src,base,fa){
+  var out=[],cur=null,curG=null;
+  for(var i=0;i<src.length;i++){
+    var g=Math.floor((base+i)/fa),r=src[i];
+    if(g!==curG){if(cur)out.push(cur);cur=[r[0],r[1],r[2],r[3]];curG=g}
+    else{if(r[1]>cur[1])cur[1]=r[1];if(r[2]<cur[2])cur[2]=r[2];cur[3]=r[3]}
+  }
+  if(cur)out.push(cur);
+  return {c:out,g0:Math.floor(base/fa)};
+}
+function aggregate(F,raw){
+  if(RPL.on&&!raw)return aggArr(M.a.slice(0,Math.max(50,RPL.abs-M.base)),M.base,Math.max(F,12)/12);
+  if(F<12)return aggArr(S.cndl,S.cbase,F);
+  return aggArr(M.a,M.base,F/12);
+}
+function fT(id,F,full){
+  var d=new Date(S.t0+id*5000);
+  if(F>=720)return d.toLocaleString('en-IN',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',hour12:false});
+  return d.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',second:(F>=12&&!full)?undefined:'2-digit',hour12:false});
+}
+
+/* indicators */
+function smaA(a,p){var o=[],s=0;for(var i=0;i<a.length;i++){s+=a[i];if(i>=p)s-=a[i-p];o.push(i>=p-1?s/p:null)}return o}
+function emaFull(a,p){var o=[],k=2/(p+1),e=a[0];for(var i=0;i<a.length;i++){e=i?a[i]*k+e*(1-k):a[0];o.push(e)}return o}
+function emaA(a,p){return emaFull(a,p).map(function(v,i){return i>=p-1?v:null})}
+/* +1 when the fast EMA crosses above the slow one at index i, -1 when it crosses below, else 0 */
+function crossAt(a,b,i){
+  if(i<1||a[i]===null||b[i]===null||a[i-1]===null||b[i-1]===null)return 0;
+  var d0=a[i-1]-b[i-1],d1=a[i]-b[i];
+  if(d0<=0&&d1>0)return 1;
+  if(d0>=0&&d1<0)return -1;
+  return 0;
+}
+function bbA(a,p,m){
+  var mid=smaA(a,p),up=[],lo=[];
+  for(var i=0;i<a.length;i++){
+    if(mid[i]===null){up.push(null);lo.push(null);continue}
+    var v=0;for(var j=i-p+1;j<=i;j++){var d=a[j]-mid[i];v+=d*d}
+    var sd=Math.sqrt(v/p);up.push(mid[i]+m*sd);lo.push(mid[i]-m*sd);
+  }
+  return {mid:mid,up:up,lo:lo};
+}
+/* Wilder ATR over candles [o,h,l,c] */
+function atrA(c,p){
+  var n=c.length,tr=[],o=[];
+  for(var i=0;i<n;i++){
+    if(i===0){tr.push(c[0][1]-c[0][2]);o.push(null);continue}
+    var pc=c[i-1][3];
+    tr.push(Math.max(c[i][1]-c[i][2],Math.abs(c[i][1]-pc),Math.abs(c[i][2]-pc)));
+    if(i<p)o.push(null);
+    else if(i===p){var s=0;for(var j=1;j<=p;j++)s+=tr[j];o.push(s/p)}
+    else o.push((o[i-1]*(p-1)+tr[i])/p);
+  }
+  return o;
+}
+/* Supertrend: d is +1 in an uptrend (line below price) and -1 in a downtrend (line above) */
+function supertrendA(c,p,m){
+  var atr=atrA(c,p),n=c.length,st=[],dr=[],fu=[],fl=[],first=-1;
+  for(var i=0;i<n;i++){
+    if(atr[i]===null){st.push(null);dr.push(0);fu.push(null);fl.push(null);continue}
+    var hl=(c[i][1]+c[i][2])/2,bu=hl+m*atr[i],bl=hl-m*atr[i];
+    if(first<0){first=i;fu.push(bu);fl.push(bl);dr.push(c[i][3]>=hl?1:-1)}
+    else{
+      var pc=c[i-1][3];
+      fu.push((bu<fu[i-1]||pc>fu[i-1])?bu:fu[i-1]);
+      fl.push((bl>fl[i-1]||pc<fl[i-1])?bl:fl[i-1]);
+      if(dr[i-1]===1)dr.push(c[i][3]<fl[i]?-1:1);else dr.push(c[i][3]>fu[i]?1:-1);
+    }
+    st.push(dr[i]===1?fl[i]:fu[i]);
+  }
+  return {v:st,d:dr};
+}
+/* Parabolic SAR with acceleration step and maximum */
+function sarA(c,step,mx){
+  var n=c.length,v=[],d=[],i;
+  for(i=0;i<n;i++){v.push(null);d.push(0)}
+  if(n<3)return {v:v,d:d};
+  var bull=c[1][3]>=c[0][3],ep=bull?c[1][1]:c[1][2],sar=bull?c[0][2]:c[0][1],af=step;
+  v[1]=sar;d[1]=bull?1:-1;
+  for(i=2;i<n;i++){
+    sar=sar+af*(ep-sar);
+    if(bull){
+      sar=Math.min(sar,c[i-1][2],c[i-2][2]);
+      if(c[i][2]<sar){bull=false;sar=ep;ep=c[i][2];af=step}
+      else if(c[i][1]>ep){ep=c[i][1];af=Math.min(af+step,mx)}
+    }else{
+      sar=Math.max(sar,c[i-1][1],c[i-2][1]);
+      if(c[i][1]>sar){bull=true;sar=ep;ep=c[i][1];af=step}
+      else if(c[i][2]<ep){ep=c[i][2];af=Math.min(af+step,mx)}
+    }
+    v[i]=sar;d[i]=bull?1:-1;
+  }
+  return {v:v,d:d};
+}
+function smaN(a,p){
+  var o=[];
+  for(var i=0;i<a.length;i++){
+    var ok=i>=p-1,s=0;
+    if(ok){for(var j=i-p+1;j<=i;j++){if(a[j]===null){ok=false;break}s+=a[j]}}
+    o.push(ok?s/p:null);
+  }
+  return o;
+}
+/* Slow stochastic: %K over p candles, smoothed by sk, %D is an sd-average of %K */
+function stochA(c,p,sk,sd){
+  var raw=[];
+  for(var i=0;i<c.length;i++){
+    if(i<p-1){raw.push(null);continue}
+    var hh=-Infinity,ll=Infinity;
+    for(var j=i-p+1;j<=i;j++){if(c[j][1]>hh)hh=c[j][1];if(c[j][2]<ll)ll=c[j][2]}
+    raw.push(hh===ll?50:(c[i][3]-ll)/(hh-ll)*100);
+  }
+  var K=smaN(raw,sk);
+  return {k:K,d:smaN(K,sd)};
+}
+/* Wilder ADX with +DI and -DI */
+function adxA(c,p){
+  var n=c.length,adx=[],pdi=[],mdi=[],dx=[],sTR=0,sP=0,sM=0,i;
+  for(i=0;i<n;i++){adx.push(null);pdi.push(null);mdi.push(null);dx.push(null)}
+  for(i=1;i<n;i++){
+    var up=c[i][1]-c[i-1][1],dn=c[i-1][2]-c[i][2],pc=c[i-1][3];
+    var tr=Math.max(c[i][1]-c[i][2],Math.abs(c[i][1]-pc),Math.abs(c[i][2]-pc));
+    var pm=(up>dn&&up>0)?up:0,mm=(dn>up&&dn>0)?dn:0;
+    if(i<=p){sTR+=tr;sP+=pm;sM+=mm}else{sTR=sTR-sTR/p+tr;sP=sP-sP/p+pm;sM=sM-sM/p+mm}
+    if(i>=p){
+      var a=sTR?100*sP/sTR:0,b=sTR?100*sM/sTR:0;
+      pdi[i]=a;mdi[i]=b;dx[i]=(a+b)?100*Math.abs(a-b)/(a+b):0;
+      if(i===2*p-1){var s=0;for(var j=p;j<=2*p-1;j++)s+=dx[j];adx[i]=s/p}
+      else if(i>2*p-1)adx[i]=(adx[i-1]*(p-1)+dx[i])/p;
+    }
+  }
+  return {adx:adx,pdi:pdi,mdi:mdi};
+}
+function rsiA(a,p){
+  var o=[null],g=0,l=0;
+  for(var i=1;i<a.length;i++){
+    var d=a[i]-a[i-1],gi=d>0?d:0,li=d<0?-d:0;
+    if(i<=p){g+=gi;l+=li;if(i===p){g/=p;l/=p;o.push(l===0?100:100-100/(1+g/l))}else o.push(null)}
+    else{g=(g*(p-1)+gi)/p;l=(l*(p-1)+li)/p;o.push(l===0?100:100-100/(1+g/l))}
+  }
+  return o;
+}
+
+/* Option candles come from the spot candles: premium at the spot open, high, low and close.
+   A call gains when spot rises and a put when it falls, so the call's high is at the spot high and the put's at the spot low. */
+function srcKey(){var s=S.ui.src;return s?('o-'+s.type+s.K+'-'+s.e):'spot'}
+function optCandles(ag,src){
+  var c=ag.c,g0=ag.g0,cut=c.length-800;
+  if(cut>0){c=c.slice(cut);g0+=cut}
+  var ce=src.type==='CE';
+  function P(s){return ltp(src.type,src.K,src.e,s)}
+  return {g0:g0,c:c.map(function(r){
+    var o=P(r[0]),cl=P(r[3]),a=P(ce?r[1]:r[2]),b=P(ce?r[2]:r[1]);
+    return [o,Math.max(a,o,cl),Math.min(b,o,cl),cl];
+  })};
+}
+function showOptChart(type,K,e){
+  S.ui.src={type:type,K:K,e:e};selG=null;off=0;preview=null;save();
+  closeSheet();syncChartUi();setView('chart');
+}
+function popDraw(){var sk=srcKey();for(var i=S.draws.length-1;i>=0;i--){if((S.draws[i].src||'spot')===sk){S.draws.splice(i,1);break}}}
+
+function drawChart(){
+  if(view!=='chart'){if(fs)setFs(false);return}
+  var wrap=cv.parentElement,W=Math.floor(wrap.clientWidth);if(W<80)return;
+  var f=RPL.on?Math.max(S.ui.f,12):S.ui.f,ag=aggregate(f),src=RPL.on?null:S.ui.src;
+  if(src&&src.e<=S.day){S.ui.src=src=null;save();syncChartUi()}
+  if(src)ag=optCandles(ag,src);
+  var c=ag.c,n=c.length;if(n<2)return;
+  var ind=S.ui.ind,subs=[];if(ind.rsi)subs.push('rsi');if(ind.macd)subs.push('macd');if(ind.stoch)subs.push('stoch');if(ind.adx)subs.push('adx');if(ind.atr)subs.push('atr');
+  var SH=90,AX=22,MH=fs?clamp(Math.floor(wrap.clientHeight)-subs.length*SH-AX-2,180,1400):300,H=MH+subs.length*SH+AX,dpr=window.devicePixelRatio||1;
+  if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
+  cv.style.height=H+'px';
+  cv.style.touchAction=(tool!=='pan'||(fs&&H<=wrap.clientHeight+2))?'none':'pan-y';
+  $('yAuto').hidden=!(yz!==1||yo!==0);
+  cx.setTransform(dpr,0,0,dpr,0,0);
+  var cs=getComputedStyle(document.documentElement);
+  function col(k){return cs.getPropertyValue(k).trim()}
+  var cBg=col('--surface'),cFg=col('--fg'),cMut=col('--muted'),cLine=col('--line'),cUp=col('--up'),cDn=col('--down'),cAc=col('--accent'),i1=col('--ind1'),i2=col('--ind2'),i3=col('--ind3');
+  cx.clearRect(0,0,W,H);cx.fillStyle=cBg;cx.fillRect(0,0,W,H);
+  cx.font='11px "IBM Plex Mono",ui-monospace,monospace';cx.textBaseline='middle';
+
+  var AXW=68,plotR=W-AXW,RP=Math.min(Math.round(plotR0(W,AXW)*0.6),Math.max(24,Math.round(10*cw)));
+  off=clamp(isFinite(off)?off:0,0,Math.max(0,n-5));
+  var lastVis=n-1-off;
+  function xOf(i){return plotR-RP-(lastVis-i)*cw}
+  var iFirst=Math.max(0,Math.floor(lastVis-(plotR-RP)/cw)-1),iLast=Math.min(n-1,Math.ceil(lastVis+RP/cw)+1);
+  if(iLast<iFirst){iFirst=Math.max(0,n-5);iLast=n-1}
+
+  var cl=c.map(function(r){return r[3]});
+  var P=S.ui.p,wantE=ind.ema||ind.cross;
+  var sm=ind.sma?smaA(cl,P.sma):null,e1=wantE?emaA(cl,P.ema1):null,e2=wantE?emaA(cl,P.ema2):null,bb=ind.bb?bbA(cl,20,2):null,rs=ind.rsi?rsiA(cl,14):null,mc=null;
+  if(ind.macd){
+    var e12=emaFull(cl,12),e26=emaFull(cl,26),m=e12.map(function(v,i){return v-e26[i]}),sg=emaFull(m,9);
+    mc={m:m.map(function(v,i){return i>=25?v:null}),s:sg.map(function(v,i){return i>=33?v:null}),h:m.map(function(v,i){return i>=33?v-sg[i]:null})};
+  }
+  var stv=ind.st?supertrendA(c,P.stp,P.stm):null,sr=ind.sar?sarA(c,0.02,0.2):null,
+      sto=ind.stoch?stochA(c,14,3,3):null,ad=ind.adx?adxA(c,14):null,at=ind.atr?atrA(c,14):null;
+
+  var mn=Infinity,mx=-Infinity,i;
+  for(i=iFirst;i<=iLast;i++){
+    var q=c[i];if(q[2]<mn)mn=q[2];if(q[1]>mx)mx=q[1];
+    if(bb&&bb.up[i]!==null){if(bb.up[i]>mx)mx=bb.up[i];if(bb.lo[i]<mn)mn=bb.lo[i]}
+  }
+  var pd=(mx-mn)*0.08||1;mn-=pd;mx+=pd;
+  if(yz!==1||yo!==0){var ymid=(mn+mx)/2+yo,yh=(mx-mn)/2*yz;mn=ymid-yh;mx=ymid+yh}
+  var MT=10,MB=14;
+  function Y(p){return MT+(mx-p)/(mx-mn)*(MH-MT-MB)}
+  L={f:f,g0:ag.g0,n:n,lastVis:lastVis,plotR:plotR,RP:RP,MH:MH,MT:MT,MB:MB,mn:mn,mx:mx,xOf:xOf,Y:Y};
+
+  /* grid + price axis */
+  cx.lineWidth=1;cx.strokeStyle=cLine;cx.fillStyle=cMut;cx.textAlign='left';
+  for(var g=0;g<=5;g++){
+    var gy=MT+(MH-MT-MB)*g/5;
+    cx.globalAlpha=.7;cx.beginPath();cx.moveTo(0,gy+.5);cx.lineTo(plotR,gy+.5);cx.stroke();cx.globalAlpha=1;
+    cx.fillText(fmt(mx-(mx-mn)*g/5),plotR+6,gy);
+  }
+
+  /* clipped main plot */
+  cx.save();cx.beginPath();cx.rect(0,0,plotR,MH);cx.clip();
+
+  if(!src&&S.open>mn&&S.open<mx){
+    cx.setLineDash([4,4]);cx.strokeStyle=cMut;cx.beginPath();cx.moveTo(0,Y(S.open));cx.lineTo(plotR,Y(S.open));cx.stroke();cx.setLineDash([]);
+  }
+  function plotLine(arr,color,lw,dash,yf){
+    cx.strokeStyle=color;cx.lineWidth=lw;if(dash)cx.setLineDash(dash);
+    cx.beginPath();var on=false;
+    for(var k=iFirst;k<=iLast;k++){if(arr[k]===null||arr[k]===undefined){on=false;continue}
+      var px=xOf(k),py=yf(arr[k]);if(!on){cx.moveTo(px,py);on=true}else cx.lineTo(px,py)}
+    cx.stroke();cx.setLineDash([]);cx.lineWidth=1;
+  }
+  if(bb){
+    cx.globalAlpha=.08;cx.fillStyle=cAc;cx.beginPath();var started=false,k;
+    for(k=iFirst;k<=iLast;k++){if(bb.up[k]===null)continue;if(!started){cx.moveTo(xOf(k),Y(bb.up[k]));started=true}else cx.lineTo(xOf(k),Y(bb.up[k]))}
+    for(k=iLast;k>=iFirst;k--){if(bb.lo[k]===null)continue;cx.lineTo(xOf(k),Y(bb.lo[k]))}
+    cx.closePath();cx.fill();cx.globalAlpha=1;
+    plotLine(bb.up,cAc,1,null,Y);plotLine(bb.lo,cAc,1,null,Y);plotLine(bb.mid,cAc,1,[3,3],Y);
+  }
+  if(ind.piv){
+    var pvs=pivotsA(c,ag.g0,f,P.pv||'classic'),pk=['R3','R2','R1','P','S1','S2','S3'];
+    pvs.forEach(function(sg2,si){
+      if(!sg2.lv||sg2.i1<iFirst-1||sg2.i0>iLast+1)return;
+      var xa=xOf(sg2.i0)-cw/2,xb=(si===pvs.length-1)?plotR:xOf(sg2.i1)+cw/2;
+      pk.forEach(function(k){
+        var yy=Y(sg2.lv[k]),pc=k==='P'?i3:(k[0]==='R'?cDn:cUp);
+        cx.strokeStyle=pc;cx.globalAlpha=k==='P'?.95:.7;cx.lineWidth=1;
+        cx.beginPath();cx.moveTo(xa,yy);cx.lineTo(xb,yy);cx.stroke();cx.globalAlpha=1;
+        if(si===pvs.length-1){cx.fillStyle=pc;cx.textAlign='right';cx.fillText(k+' '+fmt(sg2.lv[k]),plotR-4,yy-7);cx.textAlign='left'}
+      });
+    });
+  }
+  /* candles */
+  var bw=Math.max(1,Math.floor(cw*0.7));
+  for(i=iFirst;i<=iLast;i++){
+    var r=c[i],x=Math.round(xOf(i)),up=r[3]>=r[0],colr=up?cUp:cDn;
+    cx.strokeStyle=colr;cx.fillStyle=colr;
+    cx.beginPath();cx.moveTo(x+.5,Y(r[1]));cx.lineTo(x+.5,Y(r[2]));cx.stroke();
+    var yt=Y(Math.max(r[0],r[3])),yb=Y(Math.min(r[0],r[3]));
+    cx.fillRect(Math.round(x-bw/2),yt,bw,Math.max(1,yb-yt));
+  }
+  if(sm)plotLine(sm,i1,1.5,null,Y);
+  if(ind.ema&&e1&&e2){plotLine(e1,i2,1.5,null,Y);plotLine(e2,i3,1.5,null,Y)}
+  if(stv){
+    cx.lineWidth=2;
+    for(i=Math.max(1,iFirst);i<=iLast;i++){
+      if(stv.v[i]===null||stv.v[i-1]===null||stv.d[i]!==stv.d[i-1])continue;
+      cx.strokeStyle=stv.d[i]===1?cUp:cDn;
+      cx.beginPath();cx.moveTo(xOf(i-1),Y(stv.v[i-1]));cx.lineTo(xOf(i),Y(stv.v[i]));cx.stroke();
+    }
+    cx.lineWidth=1;
+  }
+  if(sr){
+    var dr=Math.min(2.5,Math.max(1.5,cw/4));
+    for(i=iFirst;i<=iLast;i++){
+      if(sr.v[i]===null)continue;
+      cx.fillStyle=sr.d[i]===1?cUp:cDn;
+      cx.beginPath();cx.arc(xOf(i),Y(sr.v[i]),dr,0,6.2832);cx.fill();
+    }
+  }
+  if(ind.cross&&e1&&e2){
+    for(i=Math.max(1,iFirst);i<=iLast;i++){
+      var cr=crossAt(e1,e2,i);if(!cr)continue;
+      var mx0=xOf(i),my0;
+      if(cr>0){my0=Y(c[i][2])+10;cx.fillStyle=cUp;cx.beginPath();cx.moveTo(mx0,my0-6);cx.lineTo(mx0-6,my0+4);cx.lineTo(mx0+6,my0+4);cx.closePath();cx.fill()}
+      else{my0=Y(c[i][1])-10;cx.fillStyle=cDn;cx.beginPath();cx.moveTo(mx0,my0+6);cx.lineTo(mx0-6,my0-4);cx.lineTo(mx0+6,my0-4);cx.closePath();cx.fill()}
+    }
+  }
+
+  /* drawings */
+  var sk=srcKey(),tags=[],list=S.draws.filter(function(d){return (d.src||'spot')===sk});if(preview)list.push(preview);
+  var selDr=curSel();
+  function tagBox(txt,x,y,color){
+    var tw=cx.measureText(txt).width+10;x=clamp(x,tw/2+2,plotR-tw/2-2);y=clamp(y,10,MH-10);
+    cx.fillStyle=color;cx.fillRect(x-tw/2,y-8,tw,16);cx.fillStyle=cBg;cx.textAlign='center';cx.fillText(txt,x,y);cx.textAlign='left';
+  }
+  list.forEach(function(d){
+    var g=geo(d),x1=g.x1,y1=g.y1,x2=g.x2,y2=g.y2,isS=d===selDr||d===preview;
+    cx.lineWidth=isS?2.5:1.5;
+    if(d.type==='line'){
+      cx.strokeStyle=cAc;cx.beginPath();cx.moveTo(x1,y1);cx.lineTo(x2,y2);cx.stroke();
+      cx.fillStyle=cAc;[[x1,y1],[x2,y2]].forEach(function(p){cx.beginPath();cx.arc(p[0],p[1],3,0,6.2832);cx.fill()});
+    }else if(d.type==='hline'){
+      cx.strokeStyle=cAc;cx.beginPath();cx.moveTo(0,y1);cx.lineTo(plotR,y1);cx.stroke();
+      tags.push({y:y1,t:fmt(d.p1.p),c:cAc});
+    }else if(d.type==='box'){
+      cx.globalAlpha=.14;cx.fillStyle=cAc;cx.fillRect(Math.min(x1,x2),Math.min(y1,y2),Math.abs(x2-x1),Math.abs(y2-y1));cx.globalAlpha=1;
+      cx.strokeStyle=cAc;cx.strokeRect(Math.min(x1,x2),Math.min(y1,y2),Math.abs(x2-x1),Math.abs(y2-y1));
+    }else if(d.type==='fib'){
+      var xa=Math.min(x1,x2);
+      [0,0.236,0.382,0.5,0.618,0.786,1].forEach(function(lv){
+        var pr=d.p2.p+(d.p1.p-d.p2.p)*lv,ly=Y(pr);
+        cx.strokeStyle=i1;cx.globalAlpha=lv===0||lv===1?1:.75;cx.lineWidth=1;
+        cx.beginPath();cx.moveTo(xa,ly);cx.lineTo(plotR,ly);cx.stroke();cx.globalAlpha=1;
+        cx.fillStyle=i1;cx.textAlign='left';cx.fillText(lv+'  '+fmt(pr),xa+4,ly-7);
+      });
+      cx.strokeStyle=cMut;cx.setLineDash([3,3]);cx.beginPath();cx.moveTo(x1,y1);cx.lineTo(x2,y2);cx.stroke();cx.setLineDash([]);
+    }else if(d.type==='prange'){
+      var pl=Math.min(x1,x2),pr2=Math.max(x1,x2),pt2=Math.min(y1,y2),pb=Math.max(y1,y2),pu=d.p2.p>=d.p1.p,pc2=pu?cUp:cDn,pm=(x1+x2)/2;
+      cx.globalAlpha=.14;cx.fillStyle=pc2;cx.fillRect(pl,pt2,pr2-pl,pb-pt2);cx.globalAlpha=1;
+      cx.strokeStyle=pc2;cx.beginPath();cx.moveTo(pl,y1);cx.lineTo(pr2,y1);cx.moveTo(pl,y2);cx.lineTo(pr2,y2);cx.moveTo(pm,y1);cx.lineTo(pm,y2);cx.stroke();
+      var ah=pu?1:-1;cx.fillStyle=pc2;cx.beginPath();cx.moveTo(pm,y2);cx.lineTo(pm-4,y2+ah*7);cx.lineTo(pm+4,y2+ah*7);cx.closePath();cx.fill();
+      var dd=d.p2.p-d.p1.p;
+      tagBox(sgnTxt(dd)+'  ('+sgnTxt(dd/d.p1.p*100)+'%)',pm,pu?pt2-12:pb+12,pc2);
+    }else if(d.type==='drange'){
+      var dl=Math.min(x1,x2),dr2=Math.max(x1,x2),dt2=Math.min(y1,y2),db=Math.max(y1,y2),dm=(y1+y2)/2;
+      cx.globalAlpha=.12;cx.fillStyle=cAc;cx.fillRect(dl,dt2,dr2-dl,db-dt2);cx.globalAlpha=1;
+      cx.strokeStyle=cAc;cx.beginPath();cx.moveTo(dl,dt2);cx.lineTo(dl,db);cx.moveTo(dr2,dt2);cx.lineTo(dr2,db);cx.moveTo(dl,dm);cx.lineTo(dr2,dm);cx.stroke();
+      var ar=x2>=x1?1:-1;cx.fillStyle=cAc;cx.beginPath();cx.moveTo(x2,dm);cx.lineTo(x2-ar*7,dm-4);cx.lineTo(x2-ar*7,dm+4);cx.closePath();cx.fill();
+      var bars=Math.round(Math.abs(d.p2.t-d.p1.t)/f),mins=Math.round(Math.abs(d.p2.t-d.p1.t)*5/60);
+      tagBox(bars+' bars · '+fmtDur(mins),(x1+x2)/2,dm-14,cAc);
+    }else if(d.type==='long'||d.type==='short'){
+      var lg=d.type==='long',ent=d.p1.p,tp=d.p2.p,sl2=d.sl,yE=Y(ent),yT=Y(tp),yS=Y(sl2),xl=Math.min(x1,x2),xr=Math.max(x1,x2),lotq=(S.set&&S.set.lot)||LOT;
+      cx.globalAlpha=.16;cx.fillStyle=cUp;cx.fillRect(xl,Math.min(yE,yT),xr-xl,Math.abs(yT-yE));
+      cx.fillStyle=cDn;cx.fillRect(xl,Math.min(yE,yS),xr-xl,Math.abs(yS-yE));cx.globalAlpha=1;
+      cx.lineWidth=isS?2:1.2;
+      cx.strokeStyle=cUp;cx.beginPath();cx.moveTo(xl,yT);cx.lineTo(xr,yT);cx.stroke();
+      cx.strokeStyle=cDn;cx.beginPath();cx.moveTo(xl,yS);cx.lineTo(xr,yS);cx.stroke();
+      cx.strokeStyle=cMut;cx.beginPath();cx.moveTo(xl,yE);cx.lineTo(xr,yE);cx.stroke();
+      var rw=Math.abs(tp-ent),rk=Math.abs(ent-sl2),rr=rk>0?rw/rk:0,xm2=(xl+xr)/2;
+      tagBox('Target '+fmt(rw)+' ('+fmt(rw/ent*100)+'%) · ₹'+fmt(rw*lotq,0),xm2,yT+(tp>ent?-12:12),cUp);
+      tagBox('Stop '+fmt(rk)+' ('+fmt(rk/ent*100)+'%) · ₹'+fmt(rk*lotq,0),xm2,yS+(sl2<ent?12:-12),cDn);
+      tagBox((lg?'LONG':'SHORT')+'  R:R '+rr.toFixed(2),xm2,yE,cMut);
+    }
+    cx.lineWidth=1;
+    if(isS)handles(d).forEach(function(h){cx.fillStyle=cBg;cx.strokeStyle=cAc;cx.lineWidth=2;cx.beginPath();cx.arc(h.x,h.y,6,0,6.2832);cx.fill();cx.stroke();cx.lineWidth=1});
+  });
+  /* backtest trade markers */
+  if(!src&&!RPL.on&&BT.show&&BT.marks){
+    BT.marks.forEach(function(m){
+      var ia=Math.floor(m.et/f)-ag.g0,ib=Math.floor(m.xt/f)-ag.g0;
+      if(ib<iFirst-1||ia>iLast+1)return;
+      var xa2=xOf(ia),xb2=xOf(ib),ya=Y(m.e),yb=Y(m.x),cc=m.pnl>=0?cUp:cDn;
+      cx.strokeStyle=cc;cx.setLineDash([3,3]);cx.beginPath();cx.moveTo(xa2,ya);cx.lineTo(xb2,yb);cx.stroke();cx.setLineDash([]);
+      cx.fillStyle=m.dir>0?cUp:cDn;cx.beginPath();
+      if(m.dir>0){cx.moveTo(xa2,ya+3);cx.lineTo(xa2-5,ya+12);cx.lineTo(xa2+5,ya+12)}else{cx.moveTo(xa2,ya-3);cx.lineTo(xa2-5,ya-12);cx.lineTo(xa2+5,ya-12)}
+      cx.closePath();cx.fill();
+      cx.fillStyle=cc;cx.beginPath();cx.arc(xb2,yb,3,0,6.2832);cx.fill();
+    });
+  }
+  /* replay position lines */
+  if(RPL.on&&RPL.pos){
+    var rp=RPL.pos,ypp=Y(rp.entry),rpl=(c[n-1][3]-rp.entry)*rp.dir,rcl=rpl>=0?cUp:cDn;
+    cx.setLineDash([5,4]);cx.strokeStyle=rcl;cx.beginPath();cx.moveTo(0,ypp);cx.lineTo(plotR,ypp);cx.stroke();cx.setLineDash([]);
+    tags.push({y:ypp,t:(rp.dir>0?'BUY ':'SELL ')+fmt(rp.entry),c:rcl});
+    [[RPL.sl,-1,cDn,'SL'],[RPL.tp,1,cUp,'TP']].forEach(function(z){
+      if(!(z[0]>0))return;var pr3=rp.entry+rp.dir*z[1]*z[0],yy=Y(pr3);
+      cx.setLineDash([2,3]);cx.strokeStyle=z[2];cx.beginPath();cx.moveTo(0,yy);cx.lineTo(plotR,yy);cx.stroke();cx.setLineDash([]);
+      tags.push({y:yy,t:z[3]+' '+fmt(pr3),c:z[2]});
+    });
+  }
+  cx.restore();
+  tags.forEach(function(t){cx.fillStyle=t.c;cx.fillRect(plotR,t.y-8,AXW,16);cx.fillStyle=cBg;cx.textAlign='left';cx.fillText(t.t,plotR+4,t.y)});
+
+  /* last price tag */
+  var lastC=c[n-1],ly=Y(lastC[3]),lcol=lastC[3]>=lastC[0]?cUp:cDn;
+  if(ly>MT-8&&ly<MH){
+    cx.setLineDash([2,3]);cx.strokeStyle=lcol;cx.beginPath();cx.moveTo(0,ly);cx.lineTo(plotR,ly);cx.stroke();cx.setLineDash([]);
+    cx.fillStyle=lcol;cx.fillRect(plotR,ly-8,AXW,16);cx.fillStyle=cBg;cx.textAlign='left';cx.fillText(fmt(lastC[3]),plotR+4,ly);
+  }
+
+  /* sub panes */
+  var idxR=(selG!==null&&selG-ag.g0>=0&&selG-ag.g0<n)?selG-ag.g0:n-1;
+  subs.forEach(function(kind,si){
+    var y0=MH+si*SH,lbl='';
+    function dash(yf,vals){
+      cx.setLineDash([3,3]);cx.strokeStyle=cMut;cx.globalAlpha=.8;
+      vals.forEach(function(v){cx.beginPath();cx.moveTo(0,yf(v));cx.lineTo(plotR,yf(v));cx.stroke()});
+      cx.setLineDash([]);cx.globalAlpha=1;
+    }
+    function vext(arrs,init,isMax){
+      var m=init;
+      arrs.forEach(function(a){for(var q=iFirst;q<=iLast;q++){var x=a[q];if(x!==null&&x!==undefined&&(isMax?x>m:x<m))m=x}});
+      return m;
+    }
+    cx.strokeStyle=cLine;cx.beginPath();cx.moveTo(0,y0+.5);cx.lineTo(W,y0+.5);cx.stroke();
+    cx.save();cx.beginPath();cx.rect(0,y0,plotR,SH);cx.clip();
+    if(kind==='rsi'){
+      var yR=function(v){return y0+8+(100-v)/100*(SH-16)};
+      cx.setLineDash([3,3]);cx.strokeStyle=cMut;cx.globalAlpha=.8;
+      [30,70].forEach(function(v){cx.beginPath();cx.moveTo(0,yR(v));cx.lineTo(plotR,yR(v));cx.stroke()});
+      cx.setLineDash([]);cx.globalAlpha=1;
+      plotLine(rs,cAc,1.5,null,yR);
+      lbl='RSI 14'+(rs[idxR]!==null?'  '+rs[idxR].toFixed(1):'');
+    }else if(kind==='macd'){
+      var ma=1e-9,k2;
+      for(k2=iFirst;k2<=iLast;k2++){[mc.m[k2],mc.s[k2],mc.h[k2]].forEach(function(v){if(v!==null&&Math.abs(v)>ma)ma=Math.abs(v)})}
+      var yM=function(v){return y0+SH/2-v/ma*(SH/2-10)};
+      cx.strokeStyle=cMut;cx.globalAlpha=.6;cx.beginPath();cx.moveTo(0,yM(0));cx.lineTo(plotR,yM(0));cx.stroke();cx.globalAlpha=1;
+      for(k2=iFirst;k2<=iLast;k2++){
+        var hv=mc.h[k2];if(hv===null)continue;
+        cx.globalAlpha=.65;cx.fillStyle=hv>=0?cUp:cDn;
+        var by=yM(hv),b0=yM(0);cx.fillRect(Math.round(xOf(k2)-bw/2),Math.min(by,b0),bw,Math.max(1,Math.abs(by-b0)));cx.globalAlpha=1;
+      }
+      plotLine(mc.m,i1,1.5,null,yM);plotLine(mc.s,i2,1.5,null,yM);
+      lbl='MACD 12 26 9'+(mc.m[idxR]!==null?'  '+mc.m[idxR].toFixed(2):'');
+    }else if(kind==='stoch'){
+      var yS=function(v){return y0+8+(100-v)/100*(SH-16)};
+      dash(yS,[20,80]);
+      plotLine(sto.k,cAc,1.5,null,yS);plotLine(sto.d,i1,1.5,null,yS);
+      lbl='Stoch 14 3 3'+((sto.k[idxR]!==null&&sto.d[idxR]!==null)?'  K '+sto.k[idxR].toFixed(1)+'  D '+sto.d[idxR].toFixed(1):'');
+    }else if(kind==='adx'){
+      var am=Math.max(40,vext([ad.adx,ad.pdi,ad.mdi],0,true))+5;
+      var yA=function(v){return y0+8+(am-v)/am*(SH-16)};
+      dash(yA,[25]);
+      plotLine(ad.pdi,cUp,1,null,yA);plotLine(ad.mdi,cDn,1,null,yA);plotLine(ad.adx,cAc,2,null,yA);
+      lbl='ADX 14'+(ad.adx[idxR]!==null?'  '+ad.adx[idxR].toFixed(1)+'  +DI '+ad.pdi[idxR].toFixed(1)+'  -DI '+ad.mdi[idxR].toFixed(1):'');
+    }else{
+      var lo=vext([at],Infinity,false),hi=vext([at],-Infinity,true);
+      if(!isFinite(lo)||!isFinite(hi)||lo===hi){lo=0;hi=1}
+      var pd2=(hi-lo)*0.15||0.1;lo-=pd2;hi+=pd2;
+      var yT=function(v){return y0+8+(hi-v)/(hi-lo)*(SH-16)};
+      plotLine(at,i2,1.5,null,yT);
+      lbl='ATR 14'+(at[idxR]!==null?'  '+at[idxR].toFixed(2):'');
+    }
+    cx.restore();
+    cx.fillStyle=cMut;cx.textAlign='left';
+    cx.fillText(lbl,8,y0+10);
+  });
+
+  /* time axis */
+  var ay=H-AX;
+  cx.strokeStyle=cLine;cx.beginPath();cx.moveTo(0,ay+.5);cx.lineTo(W,ay+.5);cx.stroke();
+  cx.fillStyle=cMut;cx.textAlign='center';
+  var step=Math.max(1,Math.round((f>=720?120:90)/cw));
+  for(i=iFirst;i<=iLast;i++){
+    if((ag.g0+i)%step!==0)continue;
+    var tx=xOf(i);if(tx<44||tx>plotR-44)continue;
+    cx.fillText(fT((ag.g0+i)*f,f,false),tx,ay+11);
+  }
+  /* selected candle marker */
+  if(selG!==null&&selG-ag.g0>=0&&selG-ag.g0<n){
+    var sx=xOf(selG-ag.g0);
+    cx.setLineDash([3,3]);cx.strokeStyle=cFg;cx.globalAlpha=.6;cx.beginPath();cx.moveTo(sx+.5,0);cx.lineTo(sx+.5,ay);cx.stroke();cx.setLineDash([]);cx.globalAlpha=1;
+  }
+
+  /* readout */
+  var rr=c[idxR],chg=(rr[3]/rr[0]-1)*100;
+  var h='<span>'+fT((ag.g0+idxR)*f,f,true)+'</span> O <b>'+fmt(rr[0])+'</b> H <b>'+fmt(rr[1])+'</b> L <b>'+fmt(rr[2])+'</b> C <b class="'+sgnCls(chg)+'">'+fmt(rr[3])+' ('+sgnTxt(chg)+'%)</b>';
+  if(sm&&sm[idxR]!==null)h+=' <span style="color:var(--ind1)">SMA20</span> <b>'+fmt(sm[idxR])+'</b>';
+  if(ind.ema&&e1&&e1[idxR]!==null&&e2[idxR]!==null)h+=' <span style="color:var(--ind2)">EMA'+P.ema1+'</span> <b>'+fmt(e1[idxR])+'</b> <span style="color:var(--ind3)">EMA'+P.ema2+'</span> <b>'+fmt(e2[idxR])+'</b>';
+  if(ind.cross&&e1&&e2){
+    var lj=-1,lc=0;
+    for(var jj=idxR;jj>=1;jj--){var cc=crossAt(e1,e2,jj);if(cc){lj=jj;lc=cc;break}}
+    h+=lj<0?' · Abhi tak koi crossover nahi':' · Last cross <b class="'+(lc>0?'up':'down')+'">'+(lc>0?'BUY ▲':'SELL ▼')+'</b> '+fT((ag.g0+lj)*f,f,false);
+  }
+  if(bb&&bb.mid[idxR]!==null)h+=' BB <b>'+fmt(bb.lo[idxR])+' – '+fmt(bb.up[idxR])+'</b>';
+  if(stv&&stv.v[idxR]!==null)h+=' ST <b class="'+(stv.d[idxR]===1?'up':'down')+'">'+fmt(stv.v[idxR])+(stv.d[idxR]===1?' ▲':' ▼')+'</b>';
+  if(sr&&sr.v[idxR]!==null)h+=' SAR <b class="'+(sr.d[idxR]===1?'up':'down')+'">'+fmt(sr.v[idxR])+'</b>';
+  $('cRead').innerHTML=h;
+  $('liveBtn').hidden=!(off>0.5);
+}
+
+function toData(x,y){
+  var idx=L.lastVis-(L.plotR-L.RP-x)/cw;
+  var yy=clamp(y,L.MT,L.MH-L.MB);
+  return {t:(L.g0+idx+0.5)*L.f,p:L.mx-(yy-L.MT)/(L.MH-L.MT-L.MB)*(L.mx-L.mn)};
+}
+function plotR0(W,AXW){return W-AXW}
+function pt(ev){var r=cv.getBoundingClientRect();return {x:ev.clientX-r.left,y:ev.clientY-r.top}}
+function curSel(){return selD&&S.draws.indexOf(selD)>=0&&(selD.src||'spot')===srcKey()?selD:null}
+function isRR(d){return d.type==='long'||d.type==='short'}
+function geo(d){
+  var x1=L.xOf(d.p1.t/L.f-L.g0-0.5),y1=L.Y(d.p1.p);
+  return {x1:x1,y1:y1,x2:d.p2?L.xOf(d.p2.t/L.f-L.g0-0.5):x1,y2:d.p2?L.Y(d.p2.p):y1};
+}
+function handles(d){
+  var g=geo(d);
+  if(d.type==='hline')return [{k:'p1',x:L.plotR-26,y:g.y1}];
+  if(isRR(d))return [{k:'p2',x:g.x2,y:g.y2},{k:'sl',x:g.x2,y:L.Y(d.sl)}];
+  return [{k:'p1',x:g.x1,y:g.y1},{k:'p2',x:g.x2,y:g.y2}];
+}
+function segDist(px,py,x1,y1,x2,y2){
+  var dx=x2-x1,dy=y2-y1,l=dx*dx+dy*dy,t=l?clamp(((px-x1)*dx+(py-y1)*dy)/l,0,1):0;
+  return Math.hypot(px-(x1+t*dx),py-(y1+t*dy));
+}
+function hitOne(d,p){
+  var g=geo(d),T=12,xl=Math.min(g.x1,g.x2),xr=Math.max(g.x1,g.x2),yt=Math.min(g.y1,g.y2),yb=Math.max(g.y1,g.y2);
+  if(d.type==='hline')return Math.abs(p.y-g.y1)<T;
+  if(d.type==='line')return segDist(p.x,p.y,g.x1,g.y1,g.x2,g.y2)<T;
+  if(d.type==='fib')return p.x>=xl-T&&p.y>=yt-T&&p.y<=yb+T;
+  if(isRR(d)){yt=Math.min(yt,L.Y(d.sl));yb=Math.max(yb,L.Y(d.sl))}
+  return p.x>=xl-T&&p.x<=xr+T&&p.y>=yt-T&&p.y<=yb+T;
+}
+function hitDraw(p){
+  var sk=srcKey(),arr=S.draws.filter(function(d){return (d.src||'spot')===sk});
+  for(var k=arr.length-1;k>=0;k--)if(hitOne(arr[k],p))return arr[k];
+  return null;
+}
+function fixSides(d){
+  var dir=d.type==='long'?1:-1,e=d.p1.p,m=e*0.0003;
+  if(dir>0){if(d.p2.p<e+m)d.p2.p=e+m;if(d.sl>e-m)d.sl=e-m}
+  else{if(d.p2.p>e-m)d.p2.p=e-m;if(d.sl<e+m)d.sl=e+m}
+}
+function fixRR(d){
+  var dir=d.type==='long'?1:-1,e=d.p1.p,dp=Math.abs(d.p2.p-e);
+  if(dp<e*0.0005)dp=e*0.004;
+  d.p2.p=e+dir*dp;d.sl=e-dir*dp/2;
+}
+function fmtDur(m){
+  if(m<60)return m+'m';
+  var h=Math.floor(m/60),r=m%60,s2=h+'h'+(r?' '+r+'m':'');
+  return m>=375?s2+' (~'+(m/375).toFixed(1)+' din)':s2;
+}
+cv.addEventListener('pointerdown',function(ev){
+  if(!L)return;
+  var p=pt(ev);try{cv.setPointerCapture(ev.pointerId)}catch(e){}
+  ptrs[ev.pointerId]=p;
+  var ids=Object.keys(ptrs);
+  if(ids.length===2){var a=ptrs[ids[0]],b=ptrs[ids[1]];gest={k:'pinch',d0:Math.hypot(a.x-b.x,a.y-b.y)||1,cw0:cw};preview=null;return}
+  if(ids.length>2)return;
+  if(tool!=='pan'&&preview&&preview.type===tool&&p.y<L.MH&&p.x<L.plotR){
+    /* a first point is already placed: drag it, or tap/drag somewhere else for the second point */
+    if(Math.hypot(L.xOf(preview.p1.t/L.f-L.g0-0.5)-p.x,L.Y(preview.p1.p)-p.y)<24){gest={k:'pendmove'};return}
+    preview.p2=toData(p.x,p.y);gest={k:'draw',x0:p.x,y0:p.y,fin:true};req();return;
+  }
+  if(tool!=='pan'&&p.y<L.MH&&p.x<L.plotR){
+    preview={type:tool,src:srcKey(),p1:toData(p.x,p.y),p2:toData(p.x,p.y)};
+    if(isRR(preview))fixRR(preview);
+    gest={k:'draw',x0:p.x,y0:p.y};req();return;
+  }
+  if(tool==='pan'&&p.x>L.plotR&&p.y<L.MH){gest={k:'yscale',y0:p.y,yz0:yz};return}
+  var sd=tool==='pan'?curSel():null;
+  if(sd){
+    var best=null,bd=20;
+    handles(sd).forEach(function(h){var dd=Math.hypot(h.x-p.x,h.y-p.y);if(dd<bd){bd=dd;best=h}});
+    if(best){gest={k:'handle',h:best.k};return}
+    if(hitOne(sd,p)){gest={k:'move',o:JSON.parse(JSON.stringify(sd)),s:toData(p.x,p.y),moved:false};return}
+  }
+  gest={k:'pan',x0:p.x,y0:p.y,off0:off,yo0:yo,moved:false};
+});
+cv.addEventListener('pointermove',function(ev){
+  if(!ptrs[ev.pointerId]||!gest||!L)return;
+  var p=pt(ev);ptrs[ev.pointerId]=p;
+  if(gest.k==='pinch'){
+    var ids=Object.keys(ptrs);if(ids.length<2)return;
+    var a=ptrs[ids[0]],b=ptrs[ids[1]];
+    cw=clamp(gest.cw0*(Math.hypot(a.x-b.x,a.y-b.y)/gest.d0),3,30);req();
+  }else if(gest.k==='draw'){
+    preview.p2=toData(p.x,p.y);if(isRR(preview))fixRR(preview);req();
+  }else if(gest.k==='yscale'){
+    yz=clamp(gest.yz0*Math.exp((p.y-gest.y0)/160),0.15,8);req();
+  }else if(gest.k==='pendmove'){
+    if(preview){var pm=toData(p.x,p.y);preview.p1={t:pm.t,p:pm.p};if(isRR(preview)){preview.p2.t=preview.p2.t;fixRR(preview)}req()}
+  }else if(gest.k==='handle'){
+    var d=curSel();if(!d)return;var pp=toData(p.x,p.y);
+    if(gest.h==='sl'){d.sl=pp.p;fixSides(d)}
+    else if(gest.h==='p1'){if(d.type==='hline')d.p1.p=pp.p;else d.p1={t:pp.t,p:pp.p}}
+    else{d.p2={t:pp.t,p:pp.p};if(isRR(d))fixSides(d)}
+    req();
+  }else if(gest.k==='move'){
+    var d2=curSel();if(!d2)return;var pq=toData(p.x,p.y),dt=pq.t-gest.s.t,dp=pq.p-gest.s.p,o=gest.o;
+    gest.moved=true;
+    d2.p1.t=o.p1.t+dt;d2.p1.p=o.p1.p+dp;
+    if(o.p2){d2.p2.t=o.p2.t+dt;d2.p2.p=o.p2.p+dp}
+    if(o.sl!==undefined)d2.sl=o.sl+dp;
+    req();
+  }else{
+    var dx=p.x-gest.x0;if(Math.abs(dx)>4||Math.abs(p.y-gest.y0)>6)gest.moved=true;
+    if(Math.abs(dx)>4||gest.panning){gest.panning=true;off=clamp(gest.off0+dx/cw,0,Math.max(0,L.n-5))}
+    if((yz!==1||yo!==0)&&(Math.abs(p.y-gest.y0)>6||gest.ypan)){gest.ypan=true;gest.panning=true;yo=gest.yo0+(p.y-gest.y0)*(L.mx-L.mn)/(L.MH-L.MT-L.MB)}
+    req();
+  }
+});
+function endPtr(ev,cancel){
+  var p=ptrs[ev.pointerId];delete ptrs[ev.pointerId];
+  if(!gest)return;
+  if(gest.k==='pinch'){if(Object.keys(ptrs).length<2)gest=null;return}
+  if(gest.k==='pendmove'){gest=null;req();return}
+  if(gest.k==='draw'){
+    if(!cancel&&preview&&p){
+      var d=Math.hypot(p.x-gest.x0,p.y-gest.y0),tap=d<=8;
+      if(tap&&isRR(preview)){preview.p2.t=preview.p1.t+20*L.f;preview.p2.p=preview.p1.p;fixRR(preview)}
+      if(preview.type==='hline'||isRR(preview)||gest.fin||!tap){S.draws.push(preview);selD=preview;save();tool='pan';preview=null;syncTools()}
+      /* else: a tap only placed the first point; it stays on screen as a draggable point */
+    }else preview=null;
+  }else if(gest.k==='handle'||gest.k==='move'){
+    if(!cancel)save();
+  }else if(gest.k==='pan'&&!gest.moved&&!cancel&&L){
+    var hd=hitDraw({x:gest.x0,y:gest.y0});
+    if(hd){selD=hd;syncTools()}
+    else if(curSel()){selD=null;syncTools()}
+    else if(!fs){setFs(true)}
+    else{
+      var idx=Math.round(L.lastVis-(L.plotR-L.RP-gest.x0)/cw);
+      if(idx>=0&&idx<L.n){var g=L.g0+idx;selG=selG===g?null:g}
+    }
+  }
+  gest=null;req();
+}
+cv.addEventListener('pointerup',function(ev){endPtr(ev,false)});
+cv.addEventListener('pointercancel',function(ev){endPtr(ev,true)});
+
+function syncTools(){
+  var T=[['pan','Pan'],['line','Line'],['hline','H-Line'],['fib','Fib'],['box','Rect'],['prange','Price'],['drange','Date'],['long','Long'],['short','Short']],sel=curSel();
+  $('toolChips').innerHTML=T.map(function(t){return '<button type="button" class="chip sm'+(t[0]===tool?' on':'')+'" data-tool="'+t[0]+'">'+t[1]+'</button>'}).join('')+
+    (sel?'<button type="button" class="chip sm" data-act="del" style="color:var(--down)">Delete</button>':'')+
+    '<button type="button" class="chip sm" data-act="undo">Undo</button><button type="button" class="chip sm" data-act="clear">Clear</button>';
+  $('cHint').textContent=(tool==='pan'?(fs?'Ungli se kheencho (pan), do ungli se zoom. Right side ke price numbers ko upar-neeche kheencho to chart bada-chhota hoga (Auto ↕ se wapas). Drawing par tap karke select karo, phir handle kheencho ya delete karo.':'Chart par tap karo to pura screen khulega.'):HINT[tool])+(S.ui.src?' Option candles spot ki chaal se bane hain, purane candles me theta nahi joda gaya.':'');
+}
+var INFO={
+  st:'Supertrend: hara line price ke neeche = uptrend, laal line upar = downtrend. Line ka rang badalna trend badalne ka sanket hai.',
+  sar:'Parabolic SAR: dots price ke neeche (hara) = tezi, upar (laal) = mandi. Dot ka palatna reversal ka sanket hai.',
+  stoch:'Stochastic: 80 ke upar overbought, 20 ke neeche oversold. K line ka D line ko kaatna signal maana jata hai.',
+  adx:'ADX: 25 ke upar trend mazboot, neeche sideways market. +DI upar to buyers, -DI upar to sellers bhaari.',
+  piv:'Pivot Points: pichhle din ke High/Low/Close se bane levels. P = pivot, R1-R3 resistance (laal), S1-S3 support (hara). Price in levels ke paas ruk-ke palatta ya todta hai. Settings me Classic/Fibonacci/Camarilla chun sakte ho. Ek din = 375 minute.',
+  atr:'ATR: candles ki average chaal (volatility). Stop-loss ki doori tay karne me kaam aata hai.'
+};
+function syncChartUi(){
+  var sc=S.ui.src;
+  $('srcChips').innerHTML='<button type="button" class="chip sm'+(!sc?' on':'')+'" data-src="spot">Nifty spot</button>'+
+    (sc?'<button type="button" class="chip sm on" data-src="opt">NIFTY '+sc.K+' '+sc.type+' · '+expLabel(sc.e)+'</button><button type="button" class="chip sm" data-src="spot" aria-label="Option chart band karo">✕</button>':'');
+  $('tfChips').innerHTML=TF.map(function(t){return '<button type="button" class="chip sm'+(t.f===S.ui.f?' on':'')+'" data-f="'+t.f+'">'+t.l+'</button>'}).join('');
+  var P=S.ui.p,IN=[['sma','SMA '+P.sma],['ema','EMA '+P.ema1+'/'+P.ema2],['cross','Crossover'],['bb','Bollinger'],['st','Supertrend'],['sar','SAR'],['rsi','RSI'],['macd','MACD'],['stoch','Stoch'],['adx','ADX'],['atr','ATR'],['piv','Pivot']];
+  $('indChips').innerHTML=IN.map(function(t){return '<button type="button" class="chip sm'+(S.ui.ind[t[0]]?' on':'')+'" data-i="'+t[0]+'">'+t[1]+'</button>'}).join('')+
+    '<button type="button" class="chip sm'+(setOpen?' on':'')+'" data-i="set">Settings</button>';
+  $('setPanel').hidden=!setOpen;
+  [].forEach.call($('pvChips').children,function(b){b.classList.toggle('on',b.dataset.pv===(P.pv||'classic'))});
+  $('modeChips').innerHTML='<button type="button" class="chip sm'+(RPL.on?' on':'')+'" data-m="replay">⏪ Replay</button><button type="button" class="chip sm" data-m="bt">📊 Backtest</button>'+(fs?'':'<button type="button" class="chip sm" data-m="fs">⛶ Full screen</button>')+(BT.show?'<button type="button" class="chip sm on" data-m="marks">Trades ✕</button>':'');
+  syncFsT();
+  [['pE1','ema1'],['pE2','ema2'],['pS','sma'],['pST','stp'],['pSM','stm']].forEach(function(a){var el=$(a[0]);if(document.activeElement!==el)el.value=P[a[1]]});
+  $('indInfo').innerHTML=Object.keys(INFO).filter(function(k){return S.ui.ind[k]}).map(function(k){return '<div>'+INFO[k]+'</div>'}).join('');
+  syncTools();
+}
+$('tfChips').addEventListener('click',function(ev){var b=ev.target.closest('[data-f]');if(!b)return;S.ui.f=RPL.on?Math.max(+b.dataset.f,12):+b.dataset.f;selG=null;off=0;yz=1;yo=0;save();syncChartUi();req()});
+$('indChips').addEventListener('click',function(ev){
+  var b=ev.target.closest('[data-i]');if(!b)return;
+  if(b.dataset.i==='set'){setOpen=!setOpen;syncChartUi();return}
+  S.ui.ind[b.dataset.i]=!S.ui.ind[b.dataset.i];save();syncChartUi();req();
+});
+[['pE1','ema1'],['pE2','ema2'],['pS','sma']].forEach(function(a){
+  $(a[0]).addEventListener('input',function(){
+    var v=parseInt(this.value,10);
+    if(!(v>=2&&v<=200))return;
+    S.ui.p[a[1]]=v;save();syncChartUi();req();
+  });
+});
+[['pST','stp',2,100,true],['pSM','stm',0.5,10,false]].forEach(function(a){
+  $(a[0]).addEventListener('input',function(){
+    var v=a[4]?parseInt(this.value,10):parseFloat(this.value);
+    if(!(v>=a[2]&&v<=a[3]))return;
+    S.ui.p[a[1]]=v;save();syncChartUi();req();
+  });
+});
+$('presets').addEventListener('click',function(ev){
+  var b=ev.target.closest('[data-p]');if(!b)return;
+  var a=b.dataset.p.split(',');
+  S.ui.p.ema1=+a[0];S.ui.p.ema2=+a[1];S.ui.ind.ema=true;S.ui.ind.cross=true;
+  save();syncChartUi();req();
+});
+$('toolChips').addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.tool){tool=b.dataset.tool;preview=null;selD=null;syncTools();req()}
+  else if(b.dataset.act==='del'){var sd=curSel();if(sd){S.draws.splice(S.draws.indexOf(sd),1);selD=null;save();syncTools();req()}}
+  else if(b.dataset.act==='undo'){popDraw();save();syncTools();req()}
+  else if(b.dataset.act==='clear'){var sk2=srcKey();S.draws=S.draws.filter(function(d){return (d.src||'spot')!==sk2});selD=null;save();syncTools();req()}
+});
+$('srcChips').addEventListener('click',function(ev){
+  var b=ev.target.closest('[data-src]');if(!b||b.dataset.src!=='spot')return;
+  S.ui.src=null;selG=null;off=0;preview=null;save();syncChartUi();req();
+});
+$('zIn').addEventListener('click',function(){cw=clamp(cw*1.25,3,30);req()});
+$('zOut').addEventListener('click',function(){cw=clamp(cw/1.25,3,30);req()});
+$('liveBtn').addEventListener('click',function(){off=0;req()});
+$('yAuto').addEventListener('click',function(){yz=1;yo=0;req()});
+/* ---------- pivot points ---------- */
+var SESS=4500; /* one trading day = 375 minutes = 4500 five-second units */
+function pivLv(h,l,c,m){
+  var p=(h+l+c)/3,rg=h-l,o={P:p};
+  if(m==='fib'){o.R1=p+.382*rg;o.R2=p+.618*rg;o.R3=p+rg;o.S1=p-.382*rg;o.S2=p-.618*rg;o.S3=p-rg}
+  else if(m==='cam'){o.R1=c+rg*1.1/12;o.R2=c+rg*1.1/6;o.R3=c+rg*1.1/4;o.S1=c-rg*1.1/12;o.S2=c-rg*1.1/6;o.S3=c-rg*1.1/4}
+  else{o.R1=2*p-l;o.S1=2*p-h;o.R2=p+rg;o.S2=p-rg;o.R3=h+2*(p-l);o.S3=l-2*(h-p)}
+  return o;
+}
+function pivotsA(c,g0,f,mode){
+  var segs=[],cur=null,prev=null;
+  for(var i=0;i<c.length;i++){
+    var sid=Math.floor((g0+i)*f/SESS),r=c[i];
+    if(!cur||cur.sid!==sid){
+      if(cur)prev=cur;
+      cur={sid:sid,i0:i,i1:i,h:r[1],l:r[2],c:r[3],lv:null};
+      if(prev)cur.lv=pivLv(prev.h,prev.l,prev.c,mode);
+      segs.push(cur);
+    }else{cur.i1=i;if(r[1]>cur.h)cur.h=r[1];if(r[2]<cur.l)cur.l=r[2];cur.c=r[3]}
+  }
+  return segs;
+}
+
+/* ---------- full screen ---------- */
+function syncFsT(){
+  var ff=RPL.on?Math.max(S.ui.f,12):S.ui.f,tf=TF.filter(function(t){return t.f===ff})[0];
+  $('fsT').textContent=(S.ui.src?'NIFTY '+S.ui.src.K+' '+S.ui.src.type:'NIFTY spot')+' · '+(tf?tf.l:'')+(RPL.on?' · Replay':'');
+}
+function setFs(v){
+  fs=!!v;var el=$('vChart');el.classList.toggle('fs',fs);
+  if(fs)el.classList.add('hx');
+  try{document.documentElement.style.overflow=fs?'hidden':''}catch(e){}
+  syncChartUi();req();
+}
+$('fsClose').addEventListener('click',function(){setFs(false)});
+$('fsCtl').addEventListener('click',function(){$('vChart').classList.toggle('hx');req()});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){if(!$('bt').hidden)$('bt').hidden=true;else if(fs)setFs(false)}});
+$('pvChips').addEventListener('click',function(ev){var b=ev.target.closest('[data-pv]');if(!b)return;S.ui.p.pv=b.dataset.pv;S.ui.ind.piv=true;save();syncChartUi();req()});
+
+/* ---------- replay ---------- */
+function rpCandle(){return M.a[RPL.abs-1-M.base]}
+function rpPause(){RPL.play=false;clearInterval(RPL.tmr);RPL.tmr=0}
+function rpNew(){
+  var len=M.a.length,rel=len>3500?Math.floor(800+Math.random()*(len-3200)):Math.floor(len*0.4);
+  RPL.abs=M.base+Math.max(300,Math.min(rel,len-200));RPL.pos=null;RPL.tr=[];rpPause();off=0;selG=null;
+}
+function rpClose(px,why){
+  var p=RPL.pos;if(!p)return;
+  var lot=(S.set&&S.set.lot)||LOT,pts=(px-p.entry)*p.dir;
+  RPL.tr.push({dir:p.dir,entry:p.entry,exit:px,pts:pts,pnl:pts*lot,why:why});RPL.pos=null;
+}
+function rpAdv(k){
+  for(var j=0;j<k;j++){
+    if(RPL.abs>=M.base+M.a.length-1){rpPause();toast('Data khatam. "Naya start" dabao.');break}
+    RPL.abs++;var r=rpCandle(),p=RPL.pos;
+    if(p){
+      var slp=RPL.sl>0?p.entry-p.dir*RPL.sl:0,tpp=RPL.tp>0?p.entry+p.dir*RPL.tp:0;
+      if(slp&&(p.dir>0?r[2]<=slp:r[1]>=slp))rpClose(p.dir>0?Math.min(slp,r[0]):Math.max(slp,r[0]),'SL');
+      else if(tpp&&(p.dir>0?r[1]>=tpp:r[2]<=tpp))rpClose(p.dir>0?Math.max(tpp,r[0]):Math.min(tpp,r[0]),'TP');
+    }
+  }
+  off=0;
+}
+function rpStartPlay(){
+  rpPause();RPL.play=true;
+  RPL.tmr=setInterval(function(){if(document.hidden||view!=='chart'||!RPL.on)return;rpAdv(1);req();syncRp()},Math.max(40,700/RPL.spd));
+}
+function rpTrade(dir){
+  var c=rpCandle();if(!c)return;
+  if(RPL.pos){if(RPL.pos.dir===dir)return toast('Position pehle se khuli hai');rpClose(c[3],'Manual');return}
+  RPL.pos={dir:dir,entry:c[3]};
+}
+function syncRp(){
+  $('rpPanel').hidden=!RPL.on;if(!RPL.on)return;
+  var c=rpCandle(),px=c?c[3]:0,lot=(S.set&&S.set.lot)||LOT,tot=0,w=0;
+  RPL.tr.forEach(function(t){tot+=t.pnl;if(t.pnl>0)w++});
+  var h='Candle '+(RPL.abs-M.base)+'/'+(M.a.length-1)+' · '+fT((RPL.abs-1)*12,12,true)+' · Spot <b>'+fmt(px)+'</b><br>';
+  if(RPL.pos){var op=(px-RPL.pos.entry)*RPL.pos.dir;h+=(RPL.pos.dir>0?'BUY':'SELL')+' @ '+fmt(RPL.pos.entry)+' · Open <b class="'+sgnCls(op)+'">'+sgnTxt(op)+' pts (₹'+fmt(op*lot,0)+')</b><br>'}
+  else h+='Koi position nahi<br>';
+  h+='Closed ₹ <b class="'+sgnCls(tot)+'">'+fmt(tot,0)+'</b> · Trades '+RPL.tr.length+(RPL.tr.length?' · Win '+w+'/'+RPL.tr.length:'');
+  if(RPL.tr.length){var lt=RPL.tr[RPL.tr.length-1];h+=' · Last: '+(lt.dir>0?'BUY':'SELL')+' '+sgnTxt(lt.pts)+' pts ('+lt.why+')'}
+  $('rpRead').innerHTML=h;
+  $('rpPlay').textContent=RPL.play?'⏸ Pause':'▶ Play';
+  [].forEach.call($('rpPanel').querySelectorAll('[data-spd]'),function(b){b.classList.toggle('on',+b.dataset.spd===RPL.spd)});
+}
+function setReplay(on){
+  if(on===RPL.on)return;
+  RPL.on=on;
+  if(on){S.ui.src=null;if(S.ui.f<12)S.ui.f=12;BT.show=false;rpNew();$('rpSL').value='';$('rpTP').value='';RPL.sl=0;RPL.tp=0}
+  else rpPause();
+  selG=null;off=0;preview=null;save();syncChartUi();syncRp();req();
+}
+$('rpPanel').addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.spd){RPL.spd=+b.dataset.spd;if(RPL.play)rpStartPlay();syncRp();return}
+  var r=b.dataset.r;
+  if(r==='new'){rpNew()}
+  else if(r==='play'){if(RPL.play)rpPause();else rpStartPlay()}
+  else if(r==='step'){rpPause();var fa=Math.max(S.ui.f,12)/12;rpAdv(fa-(RPL.abs%fa))}
+  else if(r==='buy')rpTrade(1);
+  else if(r==='sell')rpTrade(-1);
+  else if(r==='close'){var c=rpCandle();if(RPL.pos&&c)rpClose(c[3],'Manual')}
+  syncRp();req();
+});
+$('rpSL').addEventListener('input',function(){RPL.sl=Math.max(0,parseFloat(this.value)||0);req()});
+$('rpTP').addEventListener('input',function(){RPL.tp=Math.max(0,parseFloat(this.value)||0);req()});
+
+/* ---------- backtest ---------- */
+var BT_ST=[['ema','EMA crossover'],['st','Supertrend flip'],['sar','Parabolic SAR flip'],['macd','MACD crossover'],['rsi','RSI 30/70 reversal'],['bb','Bollinger reversal'],['brk','20-candle breakout']];
+function btSignals(c,st,P){
+  var n=c.length,cl=c.map(function(r){return r[3]}),sg=[],i;
+  for(i=0;i<n;i++)sg.push(0);
+  if(st==='ema'){var a=emaA(cl,P.ema1),b=emaA(cl,P.ema2);for(i=1;i<n;i++)sg[i]=crossAt(a,b,i)}
+  else if(st==='st'||st==='sar'){
+    var z=st==='st'?supertrendA(c,P.stp,P.stm):sarA(c,0.02,0.2);
+    for(i=1;i<n;i++)if(z.v[i]!==null&&z.v[i-1]!==null&&z.d[i]!==z.d[i-1])sg[i]=z.d[i]===1?1:-1;
+  }else if(st==='macd'){
+    var e12=emaFull(cl,12),e26=emaFull(cl,26),m=e12.map(function(v,k){return v-e26[k]}),g=emaFull(m,9);
+    for(i=34;i<n;i++){if(m[i-1]<=g[i-1]&&m[i]>g[i])sg[i]=1;else if(m[i-1]>=g[i-1]&&m[i]<g[i])sg[i]=-1}
+  }else if(st==='rsi'){
+    var rs=rsiA(cl,14);
+    for(i=1;i<n;i++){if(rs[i]===null||rs[i-1]===null)continue;if(rs[i-1]<30&&rs[i]>=30)sg[i]=1;else if(rs[i-1]>70&&rs[i]<=70)sg[i]=-1}
+  }else if(st==='bb'){
+    var bb=bbA(cl,20,2);
+    for(i=1;i<n;i++){if(bb.up[i]===null||bb.up[i-1]===null)continue;if(cl[i-1]<bb.lo[i-1]&&cl[i]>=bb.lo[i])sg[i]=1;else if(cl[i-1]>bb.up[i-1]&&cl[i]<=bb.up[i])sg[i]=-1}
+  }else if(st==='brk'){
+    for(i=20;i<n;i++){var hh=-Infinity,ll=Infinity;for(var k=i-20;k<i;k++){if(c[k][1]>hh)hh=c[k][1];if(c[k][2]<ll)ll=c[k][2]}
+      if(cl[i]>hh)sg[i]=1;else if(cl[i]<ll)sg[i]=-1}
+  }
+  for(i=0;i<Math.min(n,40);i++)sg[i]=0;
+  return sg;
+}
+function btStats(arr){
+  var o={n:arr.length,w:0,net:0,gp:0,gl:0,best:-Infinity,worst:Infinity,maxDD:0,streak:0},eq=0,pk=0,ls=0;
+  arr.forEach(function(t){
+    o.net+=t.net;eq+=t.net;if(eq>pk)pk=eq;if(pk-eq>o.maxDD)o.maxDD=pk-eq;
+    if(t.net>0){o.w++;o.gp+=t.net;ls=0}else{o.gl+=-t.net;ls++;if(ls>o.streak)o.streak=ls}
+    if(t.net>o.best)o.best=t.net;if(t.net<o.worst)o.worst=t.net;
+  });
+  o.wr=o.n?o.w/o.n*100:0;o.pf=o.gl>0?o.gp/o.gl:(o.gp>0?Infinity:0);
+  o.avgW=o.w?o.gp/o.w:0;o.avgL=o.n-o.w?-o.gl/(o.n-o.w):0;o.exp=o.n?o.net/o.n:0;
+  if(!o.n){o.best=0;o.worst=0}
+  return o;
+}
+function btRun(cfg){
+  var ag=aggregate(cfg.F,true),c=ag.c,n=c.length,lot=(S.set&&S.set.lot)||LOT,fee=(S.set&&typeof S.set.fee==='number')?S.set.fee:FEE;
+  var sg=btSignals(c,cfg.st,S.ui.p),pos=null,tr=[],i;
+  function close(k,px,why){tr.push({dir:pos.dir,ki:pos.ki,xi:k,e:pos.e,x:px,pts:(px-pos.e)*pos.dir,why:why});pos=null}
+  for(i=41;i<n;i++){
+    var r=c[i],s0=sg[i-1];
+    if(s0&&pos&&pos.dir!==s0)close(i,r[0],'Signal');
+    if(s0&&!pos&&(cfg.side==='both'||(cfg.side==='long'&&s0>0)||(cfg.side==='short'&&s0<0)))
+      pos={dir:s0,ki:i,e:r[0],sl:cfg.sl>0?r[0]*(1-s0*cfg.sl/100):0,tp:cfg.tp>0?r[0]*(1+s0*cfg.tp/100):0};
+    if(pos){
+      if(pos.sl&&(pos.dir>0?r[2]<=pos.sl:r[1]>=pos.sl))close(i,pos.dir>0?Math.min(pos.sl,r[0]):Math.max(pos.sl,r[0]),'SL');
+      else if(pos.tp&&(pos.dir>0?r[1]>=pos.tp:r[2]<=pos.tp))close(i,pos.dir>0?Math.max(pos.tp,r[0]):Math.min(pos.tp,r[0]),'TP');
+    }
+  }
+  if(pos)close(n-1,c[n-1][3],'End');
+  tr.forEach(function(t){t.net=t.pts*lot*cfg.qty-2*fee;t.et=(ag.g0+t.ki)*cfg.F;t.xt=(ag.g0+t.xi)*cfg.F});
+  var cut=40+(n-40)*0.7,isT=tr.filter(function(t){return t.ki<cut}),oosT=tr.filter(function(t){return t.ki>=cut});
+  return {cfg:cfg,tr:tr,all:btStats(tr),is:btStats(isT),oos:btStats(oosT),bh:(c[n-1][3]-c[0][0])*lot*cfg.qty,n:n,fee:fee,lot:lot};
+}
+function btEq(cv2,tr){
+  var W=Math.max(200,cv2.clientWidth),H=150,dpr=window.devicePixelRatio||1;
+  cv2.width=W*dpr;cv2.height=H*dpr;
+  var x=cv2.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);
+  var cs=getComputedStyle(document.documentElement),cUp=cs.getPropertyValue('--up').trim(),cDn=cs.getPropertyValue('--down').trim(),cMut=cs.getPropertyValue('--muted').trim(),cLn=cs.getPropertyValue('--line').trim();
+  x.clearRect(0,0,W,H);
+  var eq=[0],i;tr.forEach(function(t){eq.push(eq[eq.length-1]+t.net)});
+  var mn=Math.min.apply(null,eq),mx=Math.max.apply(null,eq);if(mx===mn){mx+=1;mn-=1}
+  var pd=(mx-mn)*0.1;mn-=pd;mx+=pd;
+  function X(k){return 8+(W-16)*k/Math.max(1,eq.length-1)}
+  function Y(v){return 8+(H-16)*(mx-v)/(mx-mn)}
+  x.strokeStyle=cLn;x.beginPath();x.moveTo(0,Y(0));x.lineTo(W,Y(0));x.stroke();
+  var fin=eq[eq.length-1],cc=fin>=0?cUp:cDn;
+  x.beginPath();eq.forEach(function(v,k){k?x.lineTo(X(k),Y(v)):x.moveTo(X(k),Y(v))});
+  x.strokeStyle=cc;x.lineWidth=2;x.stroke();
+  x.lineTo(X(eq.length-1),Y(0));x.lineTo(X(0),Y(0));x.closePath();x.globalAlpha=.12;x.fillStyle=cc;x.fill();x.globalAlpha=1;
+  x.fillStyle=cMut;x.font='11px ui-monospace,monospace';x.textBaseline='top';x.fillText('Equity (₹) · '+tr.length+' trades',8,6);
+}
+function btRender(res){
+  var s=res.all,cfg=res.cfg,nm=BT_ST.filter(function(a){return a[0]===cfg.st})[0][1];
+  function tile(l,v,col){return '<div class="stat"><small>'+l+'</small><b'+(col?' style="color:var(--'+col+')"':'')+'>'+v+'</b></div>'}
+  function cl(v){return v>0?'up':(v<0?'down':'')}
+  var pf=function(o){return o.n?(isFinite(o.pf)?o.pf.toFixed(2):'∞'):'-'};
+  var h='<p class="note" style="margin:0 0 6px">'+nm+' · '+TF.filter(function(t){return t.f===cfg.F})[0].l+' · '+res.n+' candles · SL '+(cfg.sl||'off')+'% · TP '+(cfg.tp||'off')+'% · '+cfg.qty+' lot · fees ₹'+fmt(res.fee,0)+'/order</p>';
+  if(!s.n)return h+'<div class="card">Is setting par ek bhi trade nahi bana. Timeframe ya strategy badal ke dekho.</div>';
+  h+='<div class="stat-grid">'+tile('Net P&amp;L','₹'+fmt(s.net,0),cl(s.net))+tile('Trades',s.n)+tile('Win rate',s.wr.toFixed(1)+'%')+tile('Profit factor',pf(s))+
+    tile('Avg win','₹'+fmt(s.avgW,0),'up')+tile('Avg loss','₹'+fmt(s.avgL,0),'down')+tile('Expectancy / trade','₹'+fmt(s.exp,0),cl(s.exp))+tile('Max drawdown','₹'+fmt(s.maxDD,0),'down')+
+    tile('Best trade','₹'+fmt(s.best,0),'up')+tile('Worst trade','₹'+fmt(s.worst,0),'down')+tile('Lagataar haar (max)',s.streak)+tile('Sirf kharid ke rakho','₹'+fmt(res.bh,0),cl(res.bh))+'</div>';
+  h+='<div class="tblwrap"><table class="tbl"><thead><tr><th>Hissa</th><th>Trades</th><th>Win%</th><th>PF</th><th>Net ₹</th></tr></thead><tbody>'+
+    [['Pehle 70% (seekha)',res.is],['Baad ka 30% (test)',res.oos]].map(function(a){return '<tr><td>'+a[0]+'</td><td>'+a[1].n+'</td><td>'+(a[1].n?a[1].wr.toFixed(0):'-')+'</td><td>'+pf(a[1])+'</td><td style="color:var(--'+(cl(a[1].net)||'fg')+')">'+fmt(a[1].net,0)+'</td></tr>'}).join('')+'</tbody></table></div>';
+  h+='<canvas id="btEq"></canvas>';
+  h+='<div class="chips" style="margin:10px 0"><button class="btn main" id="btShow" type="button">Chart par trades dekho</button><button class="btn" id="btRp" type="button">Replay me practice</button></div>';
+  var last=res.tr.slice(-40).reverse();
+  h+='<div class="tblwrap"><table class="tbl"><thead><tr><th>#</th><th>Side</th><th>Entry → Exit</th><th>Kyu</th><th>P&amp;L ₹</th></tr></thead><tbody>'+
+    last.map(function(t,k){return '<tr><td>'+(res.tr.length-k)+'</td><td>'+(t.dir>0?'BUY':'SELL')+'</td><td>'+fmt(t.e,0)+' → '+fmt(t.x,0)+'</td><td>'+t.why+'</td><td style="color:var(--'+(cl(t.net)||'fg')+')">'+fmt(t.net,0)+'</td></tr>'}).join('')+'</tbody></table></div>';
+  if(res.tr.length>40)h+='<p class="note" style="margin-top:0">Sirf aakhri 40 trades dikhaye hain.</p>';
+  h+='<div class="card" style="font-size:13px"><b>Dhyan rakho:</b> ye data <b>simulated</b> (random) hai, asli Nifty ka nahi. Random market me koi strategy ka pakka edge nahi hota, isliye yahan ka profit/loss sirf <i>tarika samajhne</i> ke liye hai: SL/TP kaise kaam karte hain, drawdown kitna aata hai, aur kam trades me kismat kaise dhokha deti hai. Pehle 70% me achha aur baad ke 30% me kharab result = overfitting ka sanket.</div>';
+  return h;
+}
+function openBT(){
+  var c=S.ui.bt;
+  $('btSt').innerHTML=BT_ST.map(function(a){var lab=a[1];if(a[0]==='ema')lab+=' ('+S.ui.p.ema1+'/'+S.ui.p.ema2+')';if(a[0]==='st')lab+=' ('+S.ui.p.stp+', '+S.ui.p.stm+')';return '<option value="'+a[0]+'"'+(a[0]===c.st?' selected':'')+'>'+lab+'</option>'}).join('');
+  $('btF').value=String(c.F);$('btSide').value=c.side;$('btSL').value=c.sl;$('btTP').value=c.tp;$('btQ').value=c.qty;
+  $('bt').hidden=false;$('bt').scrollTop=0;
+}
+$('btClose').addEventListener('click',function(){$('bt').hidden=true});
+$('btRun').addEventListener('click',function(){
+  var c=S.ui.bt;
+  c.st=$('btSt').value;c.F=+$('btF').value;c.side=$('btSide').value;
+  c.sl=Math.max(0,parseFloat($('btSL').value)||0);c.tp=Math.max(0,parseFloat($('btTP').value)||0);c.qty=clamp(parseInt($('btQ').value,10)||1,1,100);
+  save();
+  var res=BT.res=btRun(c);
+  $('btRes').innerHTML=btRender(res);
+  if(res.all.n)btEq($('btEq'),res.tr);
+  $('btRes').scrollIntoView({behavior:'smooth',block:'start'});
+});
+$('btRes').addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b||!BT.res)return;
+  if(b.id==='btShow'){
+    if(RPL.on)setReplay(false);
+    BT.marks=BT.res.tr;BT.show=true;S.ui.src=null;S.ui.f=BT.res.cfg.F;off=0;selG=null;save();
+    $('bt').hidden=true;syncChartUi();req();toast('Trades chart par dikh rahe hain (▲ buy, ▼ sell, dot = exit)');
+  }else if(b.id==='btRp'){$('bt').hidden=true;setReplay(true);}
+});
+$('modeChips').addEventListener('click',function(ev){
+  var b=ev.target.closest('[data-m]');if(!b)return;
+  var m=b.dataset.m;
+  if(m==='replay')setReplay(!RPL.on);
+  else if(m==='bt')openBT();
+  else if(m==='fs')setFs(true);
+  else if(m==='marks'){BT.show=false;syncChartUi();req()}
+});
+
+window.addEventListener('resize',req);
+document.addEventListener('visibilitychange',function(){if(document.hidden){save();saveM()}});
+window.addEventListener('pagehide',function(){save();saveM()});
+
+/* ---------- live loop (simulated spot) ---------- */
+function tick(){
+  if(document.hidden)return;
+  S.spot=Math.max(1000,S.spot*Math.exp(0.00015*gauss()));
+  S.hist.push(S.spot);if(S.hist.length>240)S.hist.shift();
+  candleTick();
+  var hit=checkPending().concat(checkTriggers());
+  if(hit.length){save();toast(hit.join(' | '));refreshAll()}
+  if(view==='ord'&&oSub==='orders')renderPending(false);
+  if(!$('stSheet').hidden&&stSt)renderSt();
+  updateHeader();
+  if(view==='chart')drawChart();
+  if(view==='chain'){updateChain();updateChart()}
+  if(view==='pos')updatePositions();
+  updateSheet();
+  if(++ticks%10===0)save();
+  if(ticks%60===0)saveM();
+}
+
+ensureHist();ensureCandles();syncChartUi();ensureExp();renderChips();buildChain(false);updateChart();renderPositions(true);renderOrders();updateHeader();
+setInterval(tick,1000);
+})();
+</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script></body></html>
